@@ -1,0 +1,1 @@
+An interesting premise, and I caught occasional glimmers of insight, but I couldn't get past the sense of patriarchy that pervaded it. The only women in the entire book are artefacts of the sentient ocean, based in turn on the fantasies of the male protagonists. Frustrating.
