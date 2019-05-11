@@ -1,0 +1,9 @@
+- Work on building up good communication patterns. If you’re a leader, schedule regular chats with everyone (I label them ‘coffee and chat’ rather than ‘one-to-on’ to set a clear expectation.) Work on your listening skills. Pay attention to emotions: your team mates’ and your own.
+
+- Recognise and compensate for power dynamics, e.g. those of seniority, length of time at company, loudness of voice, skillset, race, gender, first language, country of origin &c. &c. Tackle abuses of power, such as speaking over the top of another colleague, making in-jokes, forming cliques.
+
+- Recognise that good collaboration practices are skills that take time to acquire. Don’t expect people to be good at them straight away. Build in time to practise them. With my current team we’ve set aside an hour a week to practise collaborative programming (pair- or mob programming). After a few weeks of deliberate practice, I’m seeing more spontaneous collaboration.
+
+- Work to avoid blame. If someone does something wrong, tell them and help them improve, but make it about the action, not the person. (On the other hand, if someone consistently steps out of line and refuses to improve, then this needs to be tackled decisively; one abusive person in a team can completely undermine any psychological safety.)
+
+- Believe your colleagues. If someone is having difficulty, pay attention to them. I worked on a project where the client representative was abusive and prone to fits of rage; my managers didn’t believe my team when we told them that we were struggling; we began to doubt our own sanity. Don’t be that manager.
