@@ -8,3 +8,11 @@ Key ideas for me:
 - A reminder that many apparent physical laws may seem specific at the macro level, but are probabilistic at the micro level. For example the behaviours of gases.
 
 Lots to digest, think about and revisit.
+
+## Quotations
+
+> The empirical basis of objective science has thus nothing ‘absolute’ about it. Science does not rest upon solid bedrock. The bold structure of its theories rises, as it were, above a swamp. It is like a building erected on piles. The piles are driven down from above into the swamp, but not down to any natural or ‘given’ base; and if we stop driving the piles deeper, it is not because we have reached firm ground. We simply stop when we are satisfied that the piles are firm enough to carry the structure, at least for the time being.
+-- ch. 5 § 30 pp. 93 f.
+
+> We should always try to clarify and strengthen our opponent’s position as much as possible before criticizing [them], if we wish our criticism to be worth while. 
+-- ch. 10 § 80 note *5 p. 258
