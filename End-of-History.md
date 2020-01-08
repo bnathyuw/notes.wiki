@@ -1,0 +1,1 @@
+Possibly the point at which our profane time ends and we rejoin the Golden Age (see [[Eliade|Eliade, M. Myth of the Eternal Return .. cosmos and history]]); possibly the trope that key structures in our world will cease to change.
