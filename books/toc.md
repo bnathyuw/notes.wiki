@@ -1,1 +1,1 @@
-<<Navigation(TOC,books,true)>>
+<<Navigation()>>
