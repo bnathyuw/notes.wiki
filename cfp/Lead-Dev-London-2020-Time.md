@@ -1,14 +1,16 @@
 ## Arrows and Cycles: how competing concepts of time shape how we write software
 
-Do you ever feel you've been performing the same task over and over again? Or do you find yourself swept along by events beyond your control? From prehistoric times, humans have turned to metaphors to understand time, seeing it as eternally repeating cycles, or as the relentless arrow of history. These competing concepts have a strong influence on the way we think about writing software.
+Do you ever feel you've been performing the same task over and over again? Or do you find yourself swept along by events beyond your control? Have you wondered why teams start each sprint with a fresh backlog, why Scrum sometimes feels awkward when delivering a closely specified product, or why large companies like to spin up internal startups?
+
+From prehistoric times, humans have turned to metaphors to understand time, seeing it as eternally repeating cycles, or as the relentless arrow of history. These competing concepts run deep in human culture, so it's not surprising they have a strong influence on the way we think about writing software.
 
 In this talk, we will explore myths and rituals from ancient times right up to today. We will see how the behaviour of software teams and companies follow the same patterns. We will dip into philosophy, sociology and history of religions to look at how these concepts of time arise, and consider how Lean and Agile thinking depends on the same ideas. 
 
-We will see how these metaphors give us ways to help our teams navigate times of change and times of stasis, and how they can help us identify appropriate development processes for different situations.
+We will take away a set of tools for inspecting our processes. We will have a deeper understanding of why we perform some activities, and be better placed to challenge others. Most importantly, we'll be able to think about which methodologies are best suited to different situations.
 
 ### How is your talk relevant to our audience? 
 
-
+When engineering software, we turn to design patterns to solve commonly encountered problems. When engineering teams and processes, we have a similar need for patterns to guide our understanding. In this talk I will encourage our audience to reflect on patterns of thinking that have become intrinsic in human culture, and to think how, by acknowledging them, we can enable our teams to work more effectively.
 
 ### What interests you in speaking at this conference?
 
