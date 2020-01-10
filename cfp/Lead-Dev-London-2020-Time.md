@@ -1,10 +1,10 @@
 ## Arrows and Cycles: how competing concepts of time shape how we write software
 
-Do you ever find yourself performing the same task over and over again? Or do you find yourself swept along in an endless succession of events? From prehistoric times, humans have turned to metaphors of repeating cycles and inexorable arrows to make sense of time, and these competing concepts have a strong influence on the way we think about writing software.
+Do you ever feel you've been performing the same task over and over again? Or do you find yourself swept along by events beyond your control? From prehistoric times, humans have turned to metaphors to understand time, seeing it as eternally repeating cycles, or as the relentless arrow of history. These competing concepts have a strong influence on the way we think about writing software.
 
-In this talk, we will explore myths and rituals from ancient times right up to today, and will see how often the behaviour of software teams and companies follows the same patterns. We will dip into philosophy, sociology and history or religions to look at how the competing concepts of time arise, and then look at how they underpin Lean and Agile. 
+In this talk, we will explore myths and rituals from ancient times right up to today. We will see how the behaviour of software teams and companies follow the same patterns. We will dip into philosophy, sociology and history of religions to look at how these concepts of time arise, and consider how Lean and Agile thinking depends on the same ideas. 
 
-We will see how these metaphors can give us ways to help our teams navigate both times of change and times of statis, and how they give us a tool for identifying appropriate development processes for different types of work.
+We will see how these metaphors give us ways to help our teams navigate times of change and times of stasis, and how they can help us identify appropriate development processes for different situations.
 
 ### How is your talk relevant to our audience? 
 
