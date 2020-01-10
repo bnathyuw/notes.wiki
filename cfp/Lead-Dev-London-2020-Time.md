@@ -1,4 +1,4 @@
-## Arrows and Cycles: how competing concepts of time shape how we write software
+## Arrows and Cycles: how competing concepts of time shape software processes
 
 Do you ever feel you've been performing the same task over and over again? Or do you find yourself swept along by events beyond your control? Have you wondered why teams start each sprint with a fresh backlog, why Scrum sometimes feels awkward when delivering a closely specified product, or why large companies like to spin up internal startups?
 
