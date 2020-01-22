@@ -1,3 +1,5 @@
+# Eliade, M. (1949). _Myth of the Eternal Return: cosmos and history_. Translated from French by Willard R. Trask.
+
 Let’s preface this by mentioning that some of Eliade’s political sympathies were unsavoury. In particular he seems to have associated with far-right nationalists in pre-war Romania, and to have made questionably sincere gestures to distance himself from their thinking in his later career in the States. He apparently said he didn’t want to get involved in politics, which is a familiar trope. We should read him with this in mind, in particular because the idea of returning to traditional (~Pre-Christian) ways was a preoccupation of far-right thought at the time. Nonetheless, I find his ideas provocative, and find his approach to other cultures surprisingly open and even-handed.
 
 Eliade contends that the traditional approach to time is static. Nothing changes, nothing new can happen, everything is immanent. Everything that happens in profane time has happened in sacred time, _in illo tempore_, in that time outside time (for it cannot be _before_).

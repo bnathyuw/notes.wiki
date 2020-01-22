@@ -1,3 +1,5 @@
+# Nietzsche, F. (1887). _On the Genealogy of Morality_. Translated from German by Carol Diethe, 1994.
+
 This was a set text when I was at university, and I never got round to reading it. I have it in German, but read it English.
 
 Wow! This is one to revisit. Passages are deeply problematic (particularly because you can see how Nietzsche's ideas influenced fascist though in the c.20), but others point to enlightening ideas and thought processes.

@@ -1,3 +1,5 @@
+# Butler, J. (1990). _Gender Trouble_.
+
 Quite an intense place to introduce myself to Post-Structuralist though and Gender Theory.
 
 Butler's style is joyously dense. Every sentence, every word is packed with meanings.

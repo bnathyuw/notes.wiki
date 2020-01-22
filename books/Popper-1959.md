@@ -1,3 +1,5 @@
+# Popper, K. (1959). _The Logic of Scientific Discovery_. First English Edition.
+
 Popper writes beautifully and succinctly and his ideas are radical and revelatory. The core of his philosophy of science is explained in the first few pages, and the rest of the book tackles the complexities of applying these ideas to the messier realms of scientific endeavour.
 
 Key ideas for me:
