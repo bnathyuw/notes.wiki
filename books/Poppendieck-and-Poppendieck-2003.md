@@ -23,4 +23,11 @@ Second, it accounts for the frustrations of Water-Scrum-fall processes. This oft
 It’s also interesting to reflect how these two paradigms parallel the linear vs cyclical concepts of time discussed _intra alia_ by Eliade ([[1949|Eliade 1949]]). Production demands linear thinking, where every event follows and is caused by previous events (think Gantt charts), and where mistakes jeopardise progress towards a pre-established goal; on the other hand Development has closer parallels to a cyclical approach, in which experiments can be carried out within the safe context of an interative process, with the opportunity to wipe the slate and try another approach from one interation to the next.
 
 This comparison can be pushed harder if we look at the rituals associated with Waterfall and Agile methodologies. We could perhaps speculate about the eschatology of Waterfall projects, with a terminal crisis leading to a final reckoning, or perhaps a relentless march into the heat-death of the project. On the other hand, the ceremonies of many agile frameworks echo traditional end-of-year rituals, with the ludic orgies and confessional moments of the retrospective leading to renewal and rebirth as the new iteration commences. 
- 
+
+## Experiments
+
+The Poppendiecks mention a few powerful concepts under _Amplify Learning_.
+
+They talk about the importance of taking a breadth-first approach to software development, trying various approaches and then synthesising the successes. They refer to this as ‘Set-Based Design’: you try a set of approaches in order to keep your options open as long as possible.
+
+They also talk about the value of failure. If we’re to learn from our experiments, they can’t all deliver the required results, as we’ll never be able to calibrate our model. Instead, we need to a healthy number of _failed_ experiments. We find ourselves in the situation where success is failure, and failure is success.
