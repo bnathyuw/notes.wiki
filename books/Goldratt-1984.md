@@ -2,6 +2,10 @@
 
 ## Third Reading with Runpath Book Group
 
+### Dramatis Locus
+
+- Bearington
+
 ### Dramatis Personae
 
 - Alex Rogo
@@ -111,15 +115,28 @@ Back at home, Alex assesses his situation.
 - Sharon, straight As
 - Alex’s late night crisis
 
+### Emerging themes
 
+#### Efficiency
 
+Bill and Alex’s fellow managers talk frequently about efficiency.
 
+Alex travels to a conference to talk about how the factory’s new robots have increased efficiency. Jonah pours cold water on this by asking whether they have led to any more products being shipped. No, they haven’t.
 
+When Alex loses his cool with three workers who are reading the paper, their foreman sets them to work moving stuff around the factory floor. This hints at the unproductive nature of busy work.
 
+#### Expedition
 
+We see how expediting every order causes further disruption.
 
+#### Setup times
 
+We touch briefly on the question of setup times to produce components.
 
+#### Wider impact of mismanagement
 
+We see how business failure can lose people their jobs, which has an immediate personal impact on them.
 
+Both business failure, and the stresses of working in a poorly managed business have a personal impact. Alex and Julie’s relationship is under continuous tension, and he doesn’t spend enough time with his daughter Sharon.
 
+Business failures also have an impact on the local community. Bearington has already seen the loss of one of its two factories, the loss of Alex’s factory would remove its remaining large employer.
