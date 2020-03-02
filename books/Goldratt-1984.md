@@ -13,6 +13,7 @@
 - Bob Donovan, production manager
 - Ethan Frost, division controller
 - Fran, Rogo’s Secretary
+- Granby, big boss?
 - Hilton Smyth, another branch manager
 - Johnny Jons, marketing manager
 - Jonah
@@ -20,6 +21,7 @@
 - Lou
 - Nathan Selwin
 - Sharon Rogo, Alex and Julie’s daughter
+- Stacey Potazenik, manages inventory control
 
 ### Chapter 1
 
@@ -114,6 +116,41 @@ Back at home, Alex assesses his situation.
 
 - Sharon, straight As
 - Alex’s late night crisis
+
+### Chapter 8
+
+Tracking down Jonah. Throughput, inventory and operational expense.
+
+- Peach has questions
+- Back to mum's to find an old notebook
+- They don't make phones like they used to (this one was installed in 1936)
+- Tracking down Jonah
+- Discussing the goal with Jonah
+- Rather than Net Profit, ROI, Cash Flow, look at Throughput, Inventory and Operational Expense.
+- **Throughput** is the rate at which the system generates money through _sales_. 
+- _Not_ production.
+- **Inventory** is all the money that the system has invested in purchasing things which it intends to sell.
+- **Operational Expense** is all the money the system spends in order to turn inventory into throughput.
+- Reject local optimums [sic].
+
+### Chapter 9
+
+- Donovan wants to ship without testing.
+- A late shipment
+- Granby wants to shoot a video in front of a robot.
+- Selling more products? Throughput
+- Reducing number of people on the payroll? Operating Expenditure
+- Inventories going down? Inventory
+- You want throughput to go up while opex and inventory go down.
+- Talks this through with Lou:
+- No increase in sales.
+- Increase in overdue shipments.
+- Bring in Stacey:
+- Increase in inventory. Running robots at capacity led to more inventory. Parts without corresponding orders.
+- Bring in Bob:
+- Never have the right parts at the right time.
+- Drawing against future forecasts.
+- Carrying cost of additional inventory (another opex).
 
 ### Emerging themes
 
