@@ -236,6 +236,8 @@ The Dice Game and the fallacy of the balanced plant.
 
 ### Chapter 15
 
+First glimmers of TOC
+
 - Why, why, why?
 - Covariance
 - How to reduce the column size? Stop at the front or run at the back.
@@ -246,6 +248,13 @@ The Dice Game and the fallacy of the balanced plant.
 - Alex reverses the line. The column stays together, and the scouts notice how slowly they’re moving.
 - Empty out Herbie’s bag and distribute the weight (mostly to Alex). Herbie can now make good progress.
 - Dave is proud of his dad. Alex tells him what he’s learnt.
+
+### Chapter 16
+
+Julie has gone.
+
+- Alex picks up Sharon from his mother's.
+- Explains(ish) the situation to his kids.
 
 ### Emerging themes
 
