@@ -256,6 +256,20 @@ Julie has gone.
 - Alex picks up Sharon from his mother's.
 - Explains(ish) the situation to his kids.
 
+### Chapter 17
+
+- Domestic chaos.
+- Hilton Smyth wants a hundred sub-assemblies. He’s just been promoted and is Alex’s boss.
+- The gang aren’t excited by Alex’s discoveries.
+- Fred comes in, they ask him about production of the sub-assemblies.
+- Alex applies yesterday’s thinking to the sub-assemblies.
+- Alex bets Bob $10 they don’t ship.
+- Alex moves his mum into his house.
+- 16:00. Bob is confident he’ll win the $10.
+- Pete’s team deliver 19–21–28–32=100 items.
+- The robot hasn’t processed all the pieces in time. It could only process 19–21–25–25=90.
+- Pete and his team thought they were heroes, but they weren’t able to get the parts shipped.
+
 ### Emerging themes
 
 #### Efficiency
