@@ -9,11 +9,11 @@
 ### Dramatis Personae
 
 - Alex Rogo
+- J. Bart Granby, big boss?
 - Bill Peach, Division VP
 - Bob Donovan, production manager
 - Ethan Frost, division controller
 - Fran, Rogo’s Secretary
-- Granby, big boss?
 - Hilton Smyth, another branch manager
 - Johnny Jons, marketing manager
 - Jonah
@@ -135,6 +135,8 @@ Tracking down Jonah. Throughput, inventory and operational expense.
 
 ### Chapter 9
 
+Applying Throughput, Inventory and OpEx to Rogo's factory
+
 - Donovan wants to ship without testing.
 - A late shipment
 - Granby wants to shoot a video in front of a robot.
@@ -151,6 +153,20 @@ Tracking down Jonah. Throughput, inventory and operational expense.
 - Never have the right parts at the right time.
 - Drawing against future forecasts.
 - Carrying cost of additional inventory (another opex).
+
+### Chapter 10
+
+Getting into the nitty gritty.
+
+- Filling warehouses doesn't increase throughput.
+- Not taking Value into account. 
+- Idle time -> Process time -> Inventory. [[Time|Notes on Time]]
+- Machinery represents Inventory, Depreciation represents OpEx. "The whole plant is an investment which can be sold—for the right price and under the right circumstances"
+- Lubricating oil is pure OpEx, scrap is part Inventory, mostly OpEx.
+- Where does knowledge fit in? People?
+- Back to the robots. They're not productive, they're _counter_-productive. How can they be made productive?
+- Alex reaches out to Jonah again.
+- Alex is off to New York.
 
 ### Emerging themes
 
