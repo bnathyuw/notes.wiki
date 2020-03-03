@@ -234,6 +234,19 @@ The Dice Game and the fallacy of the balanced plant.
 - "It was a balanced system. And yet throughput went down."
 - Shipped 20 units, rather than 35.
 
+### Chapter 15
+
+- Why, why, why?
+- Covariance
+- How to reduce the column size? Stop at the front or run at the back.
+- Herbie is at the back. Didn’t want to hold anyone up. He isn’t holding any _one_ up (except Alex), but he _is_ limiting throughput.
+- Everyone is operating at full capacity (mph), but the inventory (length of the column) is increasing.
+- Alex _is_ dependent on Herbie.
+- Halfway mark: five miles in five hours.
+- Alex reverses the line. The column stays together, and the scouts notice how slowly they’re moving.
+- Empty out Herbie’s bag and distribute the weight (mostly to Alex). Herbie can now make good progress.
+- Dave is proud of his dad. Alex tells him what he’s learnt.
+
 ### Emerging themes
 
 #### Efficiency
