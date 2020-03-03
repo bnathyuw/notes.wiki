@@ -12,14 +12,17 @@
 - J. Bart Granby, big boss?
 - Bill Peach, Division VP
 - Bob Donovan, production manager
+- Davey, Alex’s son
 - Ethan Frost, division controller
 - Fran, Rogo’s Secretary
+- Herbie, the slow scout
 - Hilton Smyth, another branch manager
 - Johnny Jons, marketing manager
 - Jonah
 - Julie Rogo, Alex’s wife
 - Lou
 - Nathan Selwin
+- Ron, a scout who can walk quickly
 - Sharon Rogo, Alex and Julie’s daughter
 - Stacey Potazenik, manages inventory control
 
@@ -122,8 +125,8 @@ Back at home, Alex assesses his situation.
 Tracking down Jonah. Throughput, inventory and operational expense.
 
 - Peach has questions
-- Back to mum's to find an old notebook
-- They don't make phones like they used to (this one was installed in 1936)
+- Back to mum’s to find an old notebook
+- They don’t make phones like they used to (this one was installed in 1936)
 - Tracking down Jonah
 - Discussing the goal with Jonah
 - Rather than Net Profit, ROI, Cash Flow, look at Throughput, Inventory and Operational Expense.
@@ -135,7 +138,7 @@ Tracking down Jonah. Throughput, inventory and operational expense.
 
 ### Chapter 9
 
-Applying Throughput, Inventory and OpEx to Rogo's factory
+Applying Throughput, Inventory and OpEx to Rogo’s factory
 
 - Donovan wants to ship without testing.
 - A late shipment
@@ -158,25 +161,27 @@ Applying Throughput, Inventory and OpEx to Rogo's factory
 
 Getting into the nitty gritty.
 
-- Filling warehouses doesn't increase throughput.
+- Filling warehouses doesn’t increase throughput.
 - Not taking Value into account. 
 - Idle time -> Process time -> Inventory. [[Time|Notes on Time]]
 - Machinery represents Inventory, Depreciation represents OpEx. "The whole plant is an investment which can be sold—for the right price and under the right circumstances"
 - Lubricating oil is pure OpEx, scrap is part Inventory, mostly OpEx.
 - Where does knowledge fit in? People?
-- Back to the robots. They're not productive, they're _counter_-productive. How can they be made productive?
+- Back to the robots. They’re not productive, they’re _counter_-productive. How can they be made productive?
 - Alex reaches out to Jonah again.
 - Alex is off to New York.
 
 ### Chapter 11
 
-- It's not going well for Alex and Julie.
+Breakfast in New York
+
+- It’s not going well for Alex and Julie.
 - Alex flies to NY. Julie and the kids have gone awol.
-- Alex explain's the plant's situation to Jonah. Jonah can't offer consultancy, but he can give some "basic rules to apply".
+- Alex explain’s the plant’s situation to Jonah. Jonah can’t offer consultancy, but he can give some "basic rules to apply".
 - "Pay me the value of what you learn from me." _value_???
 - "Forget about your robots for now."
 - Smoking at breakfast!!!
-- —"Isn't high efficiency essential to making money?"  
+- —"Isn’t high efficiency essential to making money?"  
   —"Most of the time, your struggle for high efficiencies is taking you in th eopposite direction of your goal."
 - "A plant in which everyone is working all the time is very inefficient"
 - "The only way you can create excess inventory is by having excess manpower."
@@ -186,6 +191,48 @@ Getting into the nitty gritty.
 - Trimming capacity leads to increased inventory, reduced throughput and increased carrying cost. (Asserted, not proven.)
 - Two phenomena: Dependent Events, Statistical Fluctuations.
 - "Most of the factors critical to running your plant successfully cannot be determined precisely ahead of time."
+
+### Chapter 12
+
+- Alex tries to play patriarch.
+- Julie had been visiting Jane.
+- Alex agrees to be at home more for family time.
+
+### Chapter 13
+
+Learning on the hike.
+
+- Overnight Hike!
+- Troopmaster is ill, so Alex has to take over.
+- 10 miles out, 10 miles back.
+- Rogo walks at 2 mph, finds the column lengthening as scouts trail behind.
+- Gets first boy, Ron, to lead with the map.
+- Alex joins the end of the column.
+- Alex ponders Dependent Events and Statistical Fluctuations
+- Models the passage of the scouts, Ron, Davey, Herbie as Dependent Events.
+- Models the different speed people walk at as Statistical Fluctuations.
+- This of statistacal fluctuations at the plant.
+- Gaps have opened up in the column. Even after a break, they start to open up again quickly.
+- Fluctuations accumulate to increase the length of the column, but not to decrease it.
+- "Each of our speeds depends upon the speeds of those in front of us in the line."
+- "I’ve got limits on how fast I can go … there’s no limit on my ability to slow down."
+- "_dependency limits the opportunities for higher fluctuations_".
+- Compares this to the plant. The distance walked by Alex (at the end of the column) is the Throughput. The trail between Ron and Alex is Inventory. OpEx is harder to quantify in this case.
+- Dependent Events and Statistical Fluctuations are leading to higher Inventory and lower Throughput.
+- Lunchtime.
+
+### Chapter 14
+
+The Dice Game and the fallacy of the balanced plant.
+
+- Is there a trail hiking equivalent of a balanced plant?
+- Dice game: moving matchsticks between bowls.
+- Throughput: matches coming out of the last bowl.
+- Inventory: total matches in all the bowls.
+- Predict 3.5 match throughput per turn.
+- It doesn't work that way. negative fluctuations accumulate downstream.
+- "It was a balanced system. And yet throughput went down."
+- Shipped 20 units, rather than 35.
 
 ### Emerging themes
 
@@ -215,4 +262,4 @@ Business failures also have an impact on the local community. Bearington has alr
 
 #### Throughput, Inventory, Operating Expenditure
 
-Jonah's (Goldratt's) key metrics
+Jonah’s (Goldratt’s) key metrics
