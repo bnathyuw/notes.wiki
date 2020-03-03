@@ -168,6 +168,25 @@ Getting into the nitty gritty.
 - Alex reaches out to Jonah again.
 - Alex is off to New York.
 
+### Chapter 11
+
+- It's not going well for Alex and Julie.
+- Alex flies to NY. Julie and the kids have gone awol.
+- Alex explain's the plant's situation to Jonah. Jonah can't offer consultancy, but he can give some "basic rules to apply".
+- "Pay me the value of what you learn from me." _value_???
+- "Forget about your robots for now."
+- Smoking at breakfast!!!
+- —"Isn't high efficiency essential to making money?"  
+  —"Most of the time, your struggle for high efficiencies is taking you in th eopposite direction of your goal."
+- "A plant in which everyone is working all the time is very inefficient"
+- "The only way you can create excess inventory is by having excess manpower."
+- Balanced plant, where "the capacity of each and every resource is balanced exactly with demand from the market".
+- "The tendency for most managers is to trim capacity wherever they can, so no resource is idle, and everybody has something to work on."
+- "The closer you come to a blanaced plant, the closer you are to bankruptcy."
+- Trimming capacity leads to increased inventory, reduced throughput and increased carrying cost. (Asserted, not proven.)
+- Two phenomena: Dependent Events, Statistical Fluctuations.
+- "Most of the factors critical to running your plant successfully cannot be determined precisely ahead of time."
+
 ### Emerging themes
 
 #### Efficiency
@@ -193,3 +212,7 @@ We see how business failure can lose people their jobs, which has an immediate p
 Both business failure, and the stresses of working in a poorly managed business have a personal impact. Alex and Julie’s relationship is under continuous tension, and he doesn’t spend enough time with his daughter Sharon.
 
 Business failures also have an impact on the local community. Bearington has already seen the loss of one of its two factories, the loss of Alex’s factory would remove its remaining large employer.
+
+#### Throughput, Inventory, Operating Expenditure
+
+Jonah's (Goldratt's) key metrics
