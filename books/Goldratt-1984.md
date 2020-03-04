@@ -8,6 +8,7 @@
 
 ### Dramatis Personae
 
+- Ada Barnett, Julie’s mum
 - Alex Rogo
 - J. Bart Granby, big boss?
 - Bill Peach, Division VP
@@ -134,7 +135,7 @@ Tracking down Jonah. Throughput, inventory and operational expense.
 - _Not_ production.
 - **Inventory** is all the money that the system has invested in purchasing things which it intends to sell.
 - **Operational Expense** is all the money the system spends in order to turn inventory into throughput.
-- Reject local optimums [sic].
+- Reject local optimums \[sic].
 
 ### Chapter 9
 
@@ -182,12 +183,12 @@ Breakfast in New York
 - "Forget about your robots for now."
 - Smoking at breakfast!!!
 - —"Isn’t high efficiency essential to making money?"  
-  —"Most of the time, your struggle for high efficiencies is taking you in th eopposite direction of your goal."
+  —"Most of the time, your struggle for high efficiencies is taking you in the opposite direction of your goal."
 - "A plant in which everyone is working all the time is very inefficient"
 - "The only way you can create excess inventory is by having excess manpower."
 - Balanced plant, where "the capacity of each and every resource is balanced exactly with demand from the market".
 - "The tendency for most managers is to trim capacity wherever they can, so no resource is idle, and everybody has something to work on."
-- "The closer you come to a blanaced plant, the closer you are to bankruptcy."
+- "The closer you come to a balanced plant, the closer you are to bankruptcy."
 - Trimming capacity leads to increased inventory, reduced throughput and increased carrying cost. (Asserted, not proven.)
 - Two phenomena: Dependent Events, Statistical Fluctuations.
 - "Most of the factors critical to running your plant successfully cannot be determined precisely ahead of time."
@@ -230,7 +231,7 @@ The Dice Game and the fallacy of the balanced plant.
 - Throughput: matches coming out of the last bowl.
 - Inventory: total matches in all the bowls.
 - Predict 3.5 match throughput per turn.
-- It doesn't work that way. negative fluctuations accumulate downstream.
+- It doesn’t work that way. negative fluctuations accumulate downstream.
 - "It was a balanced system. And yet throughput went down."
 - Shipped 20 units, rather than 35.
 
@@ -253,10 +254,12 @@ First glimmers of TOC
 
 Julie has gone.
 
-- Alex picks up Sharon from his mother's.
+- Alex picks up Sharon from his mother’s.
 - Explains(ish) the situation to his kids.
 
 ### Chapter 17
+
+Dependent Events and Statistical Fluctuations in practice at the plant.
 
 - Domestic chaos.
 - Hilton Smyth wants a hundred sub-assemblies. He’s just been promoted and is Alex’s boss.
@@ -269,6 +272,98 @@ Julie has gone.
 - Pete’s team deliver 19–21–28–32=100 items.
 - The robot hasn’t processed all the pieces in time. It could only process 19–21–25–25=90.
 - Pete and his team thought they were heroes, but they weren’t able to get the parts shipped.
+
+### Chapter 18
+
+Finding the bottlenecks at the plant.
+
+- Alex’s kids get a call from Julie.
+- The gang understand how their attempts to run a balanced plant aren’t working out, but don’t know what to do now.
+- Track down Jonah!
+- Two types of resource: bottleneck and non-bottleneck.
+- **Bottleneck**: any resource whose capacity is equal to or _less than_ the demand placed on it.
+- **Non-Bottleneck**: any resource whose capacity is greater than the demand placed on it.
+- Don’t balance _capacity_ with demand, balance _flow of product_ with demand.
+- Bottleneck resources define the capacity.
+- "The bottleneck flow should be on a par with demand."
+- Searching for the bottleneck.
+- Attempts to do this by measuring everything: turns up some horrors, but not conclusive at finding the bottleneck.
+- "Maybe we’re being a little too methodical".
+- Bob knows where the problems usually occur.
+- Which parts are in short supply? They may come from the bottleneck. (starvation)
+- Where are there piles of work-in-progress? They may sit in front of the bottleneck. (backlog)
+- It’s NCX-10! It’s super-efficient and new, but it’s the only one and has less capacity than the older machines.  
+  \[The old process used three machines: 2 x A, 5 x B, 3 x C.  
+  A took 2 mins, B took 8 mins, C took 4 mins. NCX-10 takes 10 mins.  
+  So stage A has a capacity of 8 parts in 8 minutes, B has a capacity of 5 parts in 8 minutes, C has a capacity of 6 in 8 minutes. B is the bottleneck, so the capacity of the system is 5 parts in 8 minutes, compared with NCX-10’s capacity of 1 part in 10 minutes.]
+- Cost of supervising machines is important.
+- Cost of and time required for training is a factor.
+- Bottleneck No. 2: Heat-Treat.
+- A slow process: hours in the furnace, hours to cool.
+- There are two furnaces.
+- Most of the time they run half-empty, partly because of expediting small batches.
+- What to do?
+
+### Chapter 19
+
+Exploiting the bottlenecks
+
+- Domestic interlude with mum.
+- Jonah flies in.
+- "Have you tried to take some of the load off the bottlenecks by using other resources?" (Exploit)
+- "Having _two_ bottlenecks doesn’t mean you can’t make money."
+- "To increase the capacity of the plant is to increase the capacity of _only_ the bottlenecks."
+- "The bottlenecks stay bottlenecks. What we must do is find enough capacity for the bottlenecks to become more equal to demand."
+- "You will have capacity that is _hidden_ from you because some of your thinking is incorrect."
+- They visit the NCX-10. It’s not running! The setup people are on their break.
+- "Some percentage of a non-bottleneck’s time _should_ be idle." (Just slips this in!)
+- "If you lose one of those hours \[at the bottleneck], you have lost it forever."
+- Do they have any of the old machines? No.
+- They got rid of them to make space for inventory pens.
+- Move on to Heat Treat.
+- Can another company do the heat treating?
+- Digression into the money represented by the parts waiting for treatment. The cost of lost throughput: "how many products are you _unable_ to ship because you are missing the parts in that pile?" c. $1,000,000.
+- Quality Control. 
+- Don’t put defective parts through a bottleneck (if possible).
+- Defective parts processed by a bottleneck lose time at the bottleneck, and therefore throughput.
+- Digression into the cost per hour of a bottleneck machine.
+- Lou offers $32.50 for NCX-10 and $21 for heat-treat.
+- "How much would it cost for this entire plant to be idle for one hour?" $2,735.
+- Three ways to waste:
+  1. Sitting idle
+  2. Processing defective parts
+  3. Working on parts you don’t need.
+- "Sacrificing future money for present money".
+- Two ways to increase the capacity of bottlenecks:
+  1. "Make them work only on what will contribute to throughput _today_"
+  2. "Take some of the loadd off the bottlenecks and give it to non-bottlenecks.
+- Domestic interlude: Julie is at her parents’
+
+### Chapter 20
+
+A plan, a truce.
+
+- Alex calls Julie’s parents.It doesn’t go well.
+- The gang meet. 
+- They’ll look into shifting QC before heat treat and rearranging breaks for NCX-10.
+- Ralph will look out overdue orders so they can get the bottlenecks working on parts for these, rather than producing spare parts.
+- Alex visits Julie’s parents unannounced.
+- Goes for a walk with Julie.
+- It’s tense, but they call something of a truce.
+
+### Definitions
+
+- **Throughput**: the rate at which the system generates money through _sales_. [Ch. 8](#chapter-8)
+- **Inventory**: all the money that the system has invested in purchasing things which it intends to sell. [Ch. 8](#chapter-8)
+- **Operational Expense**: all the money the system spends in order to turn inventory into throughput. [Ch. 8](#chapter-8)
+- **Dependent Events**: an event, or series of events, must take place before another can begin. [Ch. 11](#chapter-11)
+- **Statistical Fluctuations**: kinds of information we cannot precisely predict. [Ch. 11](#chapter-11)
+- **Bottleneck**: any resource whose capacity is equal to or _less than_ the demand placed on it. [Ch. 18](#chapter-18)
+- **Non-Bottleneck**: any resource whose capacity is greater than the demand placed on it. [Ch. 18](#chapter-18)
+ 
+### Nine Rules
+
+1. Balance flow, not capacity. [Ch. 18](#chapter-18)
 
 ### Emerging themes
 
@@ -299,3 +394,12 @@ Business failures also have an impact on the local community. Bearington has alr
 #### Throughput, Inventory, Operating Expenditure
 
 Jonah’s (Goldratt’s) key metrics
+
+#### Dependent Events and Statistical Fluctuations
+
+These explain why a balanced plant is doomed to failure.
+
+#### Flow
+
+
+
