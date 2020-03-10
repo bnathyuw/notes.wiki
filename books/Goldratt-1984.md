@@ -10,11 +10,13 @@
 
 - Ada Barnett, Julie’s mum
 - Alex Rogo
+- Barbara Penn, employee communications person
 - J. Bart Granby, big boss?
 - Bill Peach, Division VP
 - Bob Donovan, production manager
 - Davey, Alex’s son
 - Ethan Frost, division controller
+- Elroy Langston, QC manager
 - Fran, Rogo’s Secretary
 - Herbie, the slow scout
 - Hilton Smyth, another branch manager
@@ -22,10 +24,15 @@
 - Jonah
 - Julie Rogo, Alex’s wife
 - Lou
+- Mario DeMonte, supervisor of centre with NCX-10
+- Mike O'Donnell, local union president
 - Nathan Selwin
+- Otto, machinist on a station that feeds NCX-10
 - Ron, a scout who can walk quickly
+- Scott Dolin, personnel manager
 - Sharon Rogo, Alex and Julie’s daughter
 - Stacey Potazenik, manages inventory control
+- Ted Spencer, heat-treat supervisor
 
 ### Chapter 1
 
@@ -350,6 +357,43 @@ A plan, a truce.
 - Alex visits Julie’s parents unannounced.
 - Goes for a walk with Julie.
 - It’s tense, but they call something of a truce.
+
+### Chapter 21
+
+First glimmers of a kanban system.
+
+- Alex has the late night glums.
+- 'Strange females'? Seriously???
+- Alex invites Julie on a date.
+- The gang get together with Ted and Mario.
+- Stacey and Ralph have been figuring out what parts are needed for the overdue orders.
+- Ralph is working on automatically generating this list.
+- Alex agrees that the priorities shouldn't be altered by expeditors.
+- Negotiating with Mike about break-time scheduling.
+- NCX-10 is starved for materials for the next priority.
+- The parts for NCX-10 haven't been produced because no one know they were priority. Otto, the machinist, was busy producing unneeded parts. Takes time to break down current run and set up for the right parts.
+- How do they communicate what parts are needed? They need _some kind of system_.
+- Getting the feeder centres to produce what the bottlenecks need won't look efficient. Problem?
+- "Maybe I did the right thing ... but I had to break all the rules to do it."
+- Fast-forward to Friday.
+- Alex and Bob are briefing all the staff on the bottlenecks.
+- Red and green tags: prioritise the red ones. Processing a red batch must start within the hour.
+- Tags will also have a number: work on the lowest number.
+- Mike agrees to the break-time policy.
+- Alex picks up Julie for their date.
+
+### Chapter 22
+
+Building on progress.
+
+- Some progress. They've shipped 12 orders, most overdue is now 44 days, compared with 58.
+- Inventory is building up in front of the bottlenecks.
+- QC is eliminating 5% defects going to NCX-10 and 7% going to heat treat.
+- NCX-10 is occasionally idle without explanation.
+- Can they offload the bottlenecks?
+- Elroy and Barbara suggest putting yellow tape on parts that have been through the bottlenecks.
+- Bob has tracked down a Zmegma (?!), which, along with the Screwmeisters (?!) and some another machine can do what NCX-10 does. => Quick capacity.
+- Bob sourced them from another plant in South End. They were going to send them for scrap.
 
 ### Definitions
 
