@@ -20,6 +20,7 @@
 - Fran, Rogo’s Secretary
 - Herbie, the slow scout
 - Hilton Smyth, another branch manager
+- Jake, machinist
 - Johnny Jons, marketing manager
 - Jonah
 - Julie Rogo, Alex’s wife
@@ -416,6 +417,42 @@ Subordinating to the bottlenecks
 - Mike H has got the team preparing the next batch for heat-treat. He has proposals to make loading quicker by making metal pallets and using a fork-lift.
 - Bob's found another previous 'efficiency' that forces them to heat treat parts that otherwise wouldn't need it.
 
+### Chapter 24
+
+The bottlenecks have spread!
+
+- Champagne party!
+- New record on shipments: up from 31 orders at $2,000,000 to 57 at $3,000,000.
+- 12% decline in WIP inventory.
+- Bill Peach is on the line, passing on Johnny Jons' praise for shipping orders.
+- Stacey runs Alex home. Julie is there, unannounced, and is heartily unimpressed by their drunken prattfalls.
+- Stacey agrees to try to patch things up with Julie, but also:
+- The bottlenecks have spread.
+- Parts are missing from stations that aren't considered bottlenecks.
+- Jonah to the rescue!
+- He'll come and visit.
+- Julie calls: it's ok.
+
+### Chapter 25
+
+All about the non-bottlenecks
+
+- Jonah is on site.
+- Looking for these new 'bottlenecks'
+- The first they visit has the needed parts in its backlog, but they're not prioritised.
+- The red parts are swamping the green parts.
+- And red parts are mounting up in front of the bottlenecks.
+- Jonah's analysis: 
+  - Overutilisation of a non-bottleneck in front of a bottleneck leads to excess inventory
+  - Overutilisation of a non-bottleneck behind a bottleneck is prevented by starvation
+  - Overutilisation of a non-bottleneck in parallel with a bottleneck leads to excess inventory if the parts produced are assembled with bottleneck parts.
+  - Overutilisation of a non-bottleneck in a production line for non-bottleneck goods leads to excess finished goods because production exceeds demand (by definition; if production didn't exceed demand, then we would have another bottleneck).
+  - Therefore, activating a non-bottleneck to capacity _always_ results in excess inventory.
+- "Making an employee work and profiting from the work are two different things."
+- "A system of local optimums is not an optimum system at all; it is a very inefficient system."
+- So the milling machines aren't real bottlenecks.
+
+
 ### Definitions
 
 - **Throughput**: the rate at which the system generates money through _sales_. [Ch. 8](#chapter-8)
@@ -429,6 +466,7 @@ Subordinating to the bottlenecks
 ### Nine Rules
 
 1. Balance flow, not capacity. [Ch. 18](#chapter-18)
+2. Activating a resource and utilising a resource are not synonymous. [Ch. 25](#chapter-25)
 
 ### Emerging themes
 
