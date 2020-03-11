@@ -25,6 +25,7 @@
 - Julie Rogo, Alex’s wife
 - Lou
 - Mario DeMonte, supervisor of centre with NCX-10
+- Mike Haley, heat-treat foreman
 - Mike O'Donnell, local union president
 - Nathan Selwin
 - Otto, machinist on a station that feeds NCX-10
@@ -394,6 +395,26 @@ Building on progress.
 - Elroy and Barbara suggest putting yellow tape on parts that have been through the bottlenecks.
 - Bob has tracked down a Zmegma (?!), which, along with the Screwmeisters (?!) and some another machine can do what NCX-10 does. => Quick capacity.
 - Bob sourced them from another plant in South End. They were going to send them for scrap.
+
+### Chapter 23
+
+Subordinating to the bottlenecks
+
+- Alex is avoiding Hilton Smyth's 'Productivity Bulletins'
+- Alex and Julie are dating.
+- Ted's here. He's not happy that Ralph wants stats on the heat treat station.
+- Ralph: heat treat doesn't seem to be processing the expected quantities. Parts are staying in the furnaces after treatment.
+- And can the bottlenecks predict shipping times?
+- Conversation with Bob
+- Staff are missing at heat-treat (and at NCX-10) because they're working at other stations. 
+- Alex would rather have them full-time at the bottlenecks, even if some of the time they're 'idle'
+- Decisions:
+  - Assign full-time staff to the bottlenecks
+  - Offload some of NCX-10's load to the old machines
+  - Send some of the heat-treat jobs to external shops
+- This means moving people around, but being careful not to create other bottlenecks
+- Mike H has got the team preparing the next batch for heat-treat. He has proposals to make loading quicker by making metal pallets and using a fork-lift.
+- Bob's found another previous 'efficiency' that forces them to heat treat parts that otherwise wouldn't need it.
 
 ### Definitions
 
