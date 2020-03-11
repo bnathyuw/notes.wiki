@@ -466,6 +466,21 @@ Subordinating to the bottlenecks
 - Ralph will try doing this for the non-bottlenecks as well.
 - Bob is worried about efficiencies and idle time.
 
+### Chapter 27
+
+- Big board meeting.
+- Bearington has shown great progress.
+- Ralph's data enable prediction of when shipments will be ready.
+- Alex's report.
+- Efficiencies dropped as inventory was consumed, but are increasing as flow picks up.
+- The backlog has gone.
+- Can Alex explain _how_ they've achieved this?
+- Alex chats with Bill: if he can deliver 15% improvements, he can get a reprieve.
+- Travelling back, Alex wonders where these sales will come from.
+- Cannibalising the next month won't do.
+- Alex and Julie.
+- Impact of Alex's irregular hours on family life.
+- They still can't figure out where their relationship is going.
 
 ### Definitions
 
