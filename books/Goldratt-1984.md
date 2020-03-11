@@ -452,6 +452,20 @@ All about the non-bottlenecks
 - "A system of local optimums is not an optimum system at all; it is a very inefficient system."
 - So the milling machines aren't real bottlenecks.
 
+### Chapter 26
+
+Subordinating to the bottlenecks
+
+- Coming up with solutions with Sharon and Davey.
+- Sharon suggests a drummer, to keep everyone in pace.
+- Davey suggests a rope, to stop people moving too far ahead.
+- Then Sharon suggests signals.
+- Back go the gang.
+- Ralph can predict what parts need to be produced for the bottlenecks.
+- Because of fluctuation, he proposes a 3-day buffer of stock.
+- Ralph will try doing this for the non-bottlenecks as well.
+- Bob is worried about efficiencies and idle time.
+
 
 ### Definitions
 
