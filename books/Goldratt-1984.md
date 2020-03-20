@@ -468,6 +468,8 @@ Subordinating to the bottlenecks
 
 ### Chapter 27
 
+Must try harder
+
 - Big board meeting.
 - Bearington has shown great progress.
 - Ralph's data enable prediction of when shipments will be ready.
@@ -482,6 +484,38 @@ Subordinating to the bottlenecks
 - Impact of Alex's irregular hours on family life.
 - They still can't figure out where their relationship is going.
 
+### Chapter 28
+
+All about time
+
+- Jonah calls from Singapore
+- Alex explains his new ultimatum; Jonah is confident, suggesting the Next Logical Step
+- Alex explains to Stacey:
+- Cut batch sizes in half.
+- Stacey: this should reduce WIP inventory by 50%.
+- It will lead to more setups, but this shouldn't be a worry
+- Alex explains over an expensive lunch
+- Four types of time for a part being processed:
+  - **Setup Time**: the time the part spends waiting for a resource, while the resource is preparing itself to work on the part.
+  - **Process Time**: the time the part spends being modified into a new, more valuable form.
+  - **Queue Time**: the time a part spends waiting for a resource while the resource is busy working on something else ahead of it.
+  - **Wait Time**: the time the part waits, not for a resource, but for another part so they can be assembled together.
+- Queue and Wait time account for most of a part's time in the plant.
+- For parts going through bottlenecks, Queue is the dominant portion.
+- For parts going through non-bottlenecks, Wait is the dominant portion.
+- Bottlenecks dictate wait time, and thereby determine inventory.
+- Cutting batch size by half cuts Process time by half, which reduces Queue and Wait time by half as well. (_Is this proven?_)
+- Bob: What about Setup time?
+- An hour saved at a non-bottleneck is a mirage.
+- So extra setup time at a non-bottleneck is just using up slack time. (_Is this proven? Does it depend on the definition of a non-bottleneck?_)
+- "Even if we double the number of setups, it won't consume all the idle time."
+- So cutting batch sizes in half should cut overall delivery time by half.
+- Plan: get marketing to promise delivery in 4 weeks (from a current 2 months, and a previous 3-4 months)
+- The gang agree.
+- Alex puts his proposal to Johnny Jons.
+- Jons agrees to 6 weeks.
+- They bet a pair of shoes each way!
+
 ### Definitions
 
 - **Throughput**: the rate at which the system generates money through _sales_. [Ch. 8](#chapter-8)
@@ -491,11 +525,16 @@ Subordinating to the bottlenecks
 - **Statistical Fluctuations**: kinds of information we cannot precisely predict. [Ch. 11](#chapter-11)
 - **Bottleneck**: any resource whose capacity is equal to or _less than_ the demand placed on it. [Ch. 18](#chapter-18)
 - **Non-Bottleneck**: any resource whose capacity is greater than the demand placed on it. [Ch. 18](#chapter-18)
+- **Setup Time**: the time the part spends waiting for a resource, while the resource is preparing itself to work on the part. [Ch. 28](#chapter-28)
+- **Process Time**: the time the part spends being modified into a new, more valuable form. [Ch. 28](#chapter-28)
+- **Queue Time**: the time a part spends waiting for a resource while the resource is busy working on something else ahead of it. [Ch. 28](#chapter-28)
+- **Wait Time**: the time the part waits, not for a resource, but for another part so they can be assembled together. [Ch. 28](#chapter-28)
  
 ### Nine Rules
 
 1. Balance flow, not capacity. [Ch. 18](#chapter-18)
 2. Activating a resource and utilising a resource are not synonymous. [Ch. 25](#chapter-25)
+3. An hour saved at a non-bottleneck is a mirage. [Ch. 28](#chapter-28)
 
 ### Emerging themes
 
