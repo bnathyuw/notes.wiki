@@ -29,6 +29,7 @@
 - Mike Haley, heat-treat foreman
 - Mike O'Donnell, local union president
 - Nathan Selwin
+- Neil Cravitz, assistant controller for the division
 - Otto, machinist on a station that feeds NCX-10
 - Ron, a scout who can walk quickly
 - Scott Dolin, personnel manager
@@ -540,6 +541,29 @@ Even smaller batches
 - The additional costs are low compared with the value of the deal.
 - Alex calls JJ: They can offer 250 parts per week, starting two weeks from getting the order.
 - BB places the order!
+
+### Chapter 30
+
+- Staff meeting:
+- The Burnside order is shipping on time.
+- Smaller batches have improved the flow.
+- They beat 15%, actually achieving 17%.
+- They're in the black.
+- Two letters:
+- Congratulations for the Burnside order.
+- Notice from Peach of a performance review of the plant.
+- Boring off-site.
+- Alex gets back to the plant to find Hilton Smyth has come to record with the robots. The robots are idle.
+- Hilton Smyth starts nosing around. Has questions.
+- Audit arrive. Take a dim view and report to HQ.
+- Revised figures show a 12.8% improvement, rather than 17%.
+- Johnny Jons and Bucky Burnside arrive by helicopter.
+- BB has come to congratulate everyone.
+- And there's a huge deal in the making.
+- Alex drops in on Julie on his way to the performance review.
+- Looks down on the town and thinks about how tomorrow's decision will affect it.
+- Alex and Julie go for a walk; he talks her through the work situation. 
+- Reconciliation.
 
 ### Definitions
 
