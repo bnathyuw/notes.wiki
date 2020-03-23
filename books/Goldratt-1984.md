@@ -565,6 +565,23 @@ Even smaller batches
 - Alex and Julie go for a walk; he talks her through the work situation. 
 - Reconciliation.
 
+### Chapter 31
+
+A trial, a coronation
+
+- Alex prepares to justify his plant's changes to Hilton and Neil.
+- He explains how and why they're breaking the rules:
+- Balancing the flow to demand, not the capacity.
+- Removing incentives based on utilisation.
+- Utilisation != activation.
+- Alex fails to convince Neil.
+- Alex goes to talk to Bill. Explains the situation.
+- Bill calls Hilton, Nathan, Johnny.
+- Bill, Ethan and Johnny are stepping up to Group level.
+- They want Alex to step into Bill's role.
+- Alex calls Jonah for more advice; Jonah tells him to become more independent.
+- "Find out what techniques are needed for effective management."
+
 ### Definitions
 
 - **Throughput**: the rate at which the system generates money through _sales_. [Ch. 8](#chapter-8)
