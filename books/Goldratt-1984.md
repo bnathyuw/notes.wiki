@@ -582,6 +582,13 @@ A trial, a coronation
 - Alex calls Jonah for more advice; Jonah tells him to become more independent.
 - "Find out what techniques are needed for effective management."
 
+### Chapter 32
+
+Beyond Socrates.
+
+- Reflecting on events over dinner with Julie.
+- They talk about common sense, common practice, and how to teach my asking questions, rather than giving answers.
+
 ### Definitions
 
 - **Throughput**: the rate at which the system generates money through _sales_. [Ch. 8](#chapter-8)
