@@ -516,6 +516,31 @@ All about time
 - Jons agrees to 6 weeks.
 - They bet a pair of shoes each way!
 
+### Chapter 29
+
+Even smaller batches
+
+- Alex wakes up from nightmares after a night with Julie.
+- Yesterday's staff meeting:
+- Half a dozen new contracts after chat with Johnny.
+- Efficiencies have gone _up_.
+- Now batches are smaller, parts move more quickly (because parts are moved in whole batches.)
+- Less idle time, and the idle periods are shorter and less noticeable.
+- Inventories are down.
+- BUT cost of parts appears to have gone up because of the additional setups.
+- Alex explains to Julie: the plant's accounting rules calculate cost by factoring in the amount of direct labour time. More setups means more direct labour time, which means higher accounted cost. But in fact their real costs haven't increased at all, because this assumes that all staff are constantly busy, when they aren't.
+- Lou and Alex attempt to find a way through: they'll attempt to pull the wool over the board's eyes.
+- JJ: Bucky Burnside wants 1000 Model 12s in two weeks' time.
+- Alex summons the gang.
+- They could produce these parts, but ony by halting all other production.
+- They could halve batch sizes again.
+- They need an electronic board from another manufacturer; it would take 4-6 weeks to ship the whole batch.
+- Can they get part shipments?
+- Can they ship by air rather than road?
+- The additional costs are low compared with the value of the deal.
+- Alex calls JJ: They can offer 250 parts per week, starting two weeks from getting the order.
+- BB places the order!
+
 ### Definitions
 
 - **Throughput**: the rate at which the system generates money through _sales_. [Ch. 8](#chapter-8)
