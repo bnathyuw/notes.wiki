@@ -613,6 +613,17 @@ All change!
 - The CCRs threaten to become a significant problem.
 - She wants to focus on this.
 - And Ralph has high ambitions for helping everyone else's projects.
+- He makes a distinction between data and information.
+- They riff on the futility of data collection and the 'merry-go-round' of corporate restructuring.
+- "If we're just looking for some arbitrary order, and we can choose among so many possibilities, then waht's the point in putting so much effort into collecting so much data?"
+
+### Chapter 34
+
+- Alex and Julie.
+- Julie suggests Alex turn to his team to help him find out what he needs to do as a manager.
+- What should he do first in his new role?
+- They suggest fact finding!
+- Alex points out that you can find tons of facts without any information.
 
 ### Definitions
 
