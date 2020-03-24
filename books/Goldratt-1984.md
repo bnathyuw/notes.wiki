@@ -589,6 +589,31 @@ Beyond Socrates.
 - Reflecting on events over dinner with Julie.
 - They talk about common sense, common practice, and how to teach my asking questions, rather than giving answers.
 
+### Chapter 33
+
+All change!
+
+- Alex and Lou.
+- Inventory is actually a liability, but is reported on the balance sheet as an asset.
+- Over the last three months they've reduced inventory, and this has been registered as a loss (!)
+- Removing that loss, profit was around 20%.
+- Now inventory has been shed, this amount can appear on the books.
+- Lou: "Measurements should induce the parts to do what's good for the organization as a whole."
+- Lou wants to go with Alex to become divisional controller.
+- Alex offers Bob a divisional role; he would rather stay at the plant and see these changes go further.
+- Bob describes how with the Burnside order, they _engineered a sale_.
+- He wants to work more closely with sales on offering incremental delivery.
+- Bob wants to be the new plant manager.
+- "Look at how many sacred cows we've had to slaughter!
+  - "Worker efficiency...
+  - "Optimum batch sizes...
+  - "Releasing work just because we have the material and the people."
+- Alex offers Stacey the role of production manager. She accepts.
+- She explains about Buffers, Holes and Capacity Constraint Resources.
+- The CCRs threaten to become a significant problem.
+- She wants to focus on this.
+- And Ralph has high ambitions for helping everyone else's projects.
+
 ### Definitions
 
 - **Throughput**: the rate at which the system generates money through _sales_. [Ch. 8](#chapter-8)
@@ -602,6 +627,9 @@ Beyond Socrates.
 - **Process Time**: the time the part spends being modified into a new, more valuable form. [Ch. 28](#chapter-28)
 - **Queue Time**: the time a part spends waiting for a resource while the resource is busy working on something else ahead of it. [Ch. 28](#chapter-28)
 - **Wait Time**: the time the part waits, not for a resource, but for another part so they can be assembled together. [Ch. 28](#chapter-28)
+- **Buffer**: the queues in front of the assembly and in front of the bottlenecks. [Ch. 33](#chapter-33)
+- **Hole**: occur when a needed part is missing from a buffer  [Ch. 33](#chapter-33) 
+- **Capacity Constraint Resource**: a resource that has the potential to leave a 'hole' in a buffer, "the sequence in which they perform their jobs \[is] very important". [Ch. 33](#chapter-33)
  
 ### Nine Rules
 
