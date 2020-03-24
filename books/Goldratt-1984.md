@@ -655,6 +655,20 @@ The Five Steps
 - [The Five Steps](#five-steps)
 - Alex and Julie reflect on the day's work.
 
+### Chapter 37
+
+Mistakes and assumptions
+
+- The gang think more about subordinating to the constraints.
+- Did they do this?
+- Stacey considers the red and green tags.
+- They are causing the holes in the assembly buffers, because CCRs are prioritising a small number of red-tag orders and never getting to the green-tag orders [see Ch. 28](#chapter-28).
+- Stacey predicts that eliminating the tags will eliminate the holes.
+- NCX-10 and heat-treat no longer have capacity at or below demand, so they are no longer bottlenecks, but they have been treated as such, and a build-up of completed parts has occurred.
+- In fact, the constraint has shifted beyond the plant to the market.
+- Bob: so when the constraint changes, everything changes.
+- Alex: but we have 20% (thanks, Stacey) extra capacity to seek new orders.
+
 ### Definitions
 
 - **Throughput**: the rate at which the system generates money through _sales_. [Ch. 8](#chapter-8)
@@ -682,11 +696,11 @@ The Five Steps
  
 From [Ch. 36](#chapter-36)
 
-1. Identify the system's constraints
-2. Decide how to exploit the constraints
-3. Subordinate everything else to the above decision
-4. Elevate the system's constraints
-5. If, in a previous step, a constraint has been broken go back to step 1.
+1. Identify the system's constraint(s).
+2. Decide how to exploit the constraint(s).
+3. Subordinate everything else to the above decision.
+4. Elevate the system's constraint(s).
+5. If in a previous step, a constraint has been broken go back to step 1, but do not allow intertia to cause a system's constraint.
 
 ### Emerging themes
 
