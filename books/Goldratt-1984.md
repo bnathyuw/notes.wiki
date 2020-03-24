@@ -635,6 +635,26 @@ The search for intrinsic order
 - "What provides the intrinsic order among various facts?"
 - At home, Julie's been reading some Socrates.
 
+### Chapter 26
+
+The Five Steps
+
+- The gang meet to discuss the point of management.
+- "A process of ongoing improvement", but is this just vacuous management speak?
+- What's the difference between what they've done and yet another 'Improvement Project'?
+- Lou turns to the measurements:
+  - Throughput
+  - Inventory
+  - Operating Expense
+- In that order!
+- "Throughput and inventory had changed by several tens of percent while operating expenses went down by less than two percent."
+- This is a Culture Change.
+- Bob highlights the word 'process' in 'process of ongoing improvement'.
+- Process: a sequence of steps to be followed.
+- Ralph: cost spreads the view across the entire plant, as everything costs money; throughput focuses you on the end of all operations.
+- [The Five Steps](#five-steps)
+- Alex and Julie reflect on the day's work.
+
 ### Definitions
 
 - **Throughput**: the rate at which the system generates money through _sales_. [Ch. 8](#chapter-8)
@@ -657,6 +677,16 @@ The search for intrinsic order
 1. Balance flow, not capacity. [Ch. 18](#chapter-18)
 2. Activating a resource and utilising a resource are not synonymous. [Ch. 25](#chapter-25)
 3. An hour saved at a non-bottleneck is a mirage. [Ch. 28](#chapter-28)
+
+### Five steps
+ 
+From [Ch. 36](#chapter-36)
+
+1. Identify the system's constraints
+2. Decide how to exploit the constraints
+3. Subordinate everything else to the above decision
+4. Elevate the system's constraints
+5. If, in a previous step, a constraint has been broken go back to step 1.
 
 ### Emerging themes
 
