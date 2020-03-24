@@ -625,7 +625,7 @@ All change!
 - They riff on the futility of data collection and the 'merry-go-round' of corporate restructuring.
 - "If we're just looking for some arbitrary order, and we can choose among so many possibilities, then what's the point in putting so much effort into collecting so much data?"
 
-### Chapter 25
+### Chapter 35
 
 The search for intrinsic order
 
@@ -635,7 +635,7 @@ The search for intrinsic order
 - "What provides the intrinsic order among various facts?"
 - At home, Julie's been reading some Socrates.
 
-### Chapter 26
+### Chapter 36
 
 The Five Steps
 
