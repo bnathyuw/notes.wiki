@@ -15,6 +15,7 @@
 - Bill Peach, Division VP
 - Bob Donovan, production manager
 - Davey, Alex’s son
+- Dick Pashky, marketing person
 - Ethan Frost, division controller
 - Elroy Langston, QC manager
 - Fran, Rogo’s Secretary
@@ -668,6 +669,35 @@ Mistakes and assumptions
 - In fact, the constraint has shifted beyond the plant to the market.
 - Bob: so when the constraint changes, everything changes.
 - Alex: but we have 20% (thanks, Stacey) extra capacity to seek new orders.
+
+### Chapter 38
+
+Doing deals, learning from science.
+
+- Alex picks up Lou and Ralph to go and meet Johnny and Dick.
+- Alex wants $10,000,000 more orders.
+- He has 20% spare capacity and wants to use it.
+- Djangler wants products at a low price ($701 at a material cost of $334.07), shipped to France.
+- Alex says they can do this. Because they have the capacity, the only cost they're worried about is the cost of materials.
+- And because they're selling to France, there's little risk other clients will get wind of the deal.
+- They do the sums, everything checks out.
+- He can offer a 3-week lead time if Djangler commits to quantities per year.
+- In the car on the way back, the reflect on the deal.
+- Lou: "You can't rely on marketing people to solve the marketing problems. They're captured by old, devastating, common practices to an even larger extent than production."
+- This takes Alex back to how he should solve the management problems.
+- Maybe Alex should look to science.
+- Johnny has signed the deal with Djangler.
+- Johnny calls back, keen to offer domestic clients the same type of deal: fixed annual quantities, with 3-week delivery on specific orders.
+- Alex is at a loose end! \[NB: suggestion that good management doesnt' mean being constantly busy]
+- How can he maintain this situation?
+- Goes to the library!
+- Julie and Alex.
+- Julie is enjoying reading Socrates
+- Alex is reflecting on the scientific method: making a hypothesis about a limited phenomenon. "IF ... THEN"
+- cf [[Popper 1959]], though Alex / Goldratt's approach appears to be verificationist: "As more and more predictions are verified, it becomes more obvious that the underlying hypothesis is correct."
+- Also touches on complexity theory. "One single common cause is the reason for a very large spectrum of different effects."
+- Julie connects the "IF ... THEN" reason to the Socratic dialogues.
+- They're lookig for Thinking Processes.
 
 ### Definitions
 
