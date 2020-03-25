@@ -720,6 +720,22 @@ Problems at the plant.
 - Alex and Lou. Alex isn't happy about this increase in lead time.
 - There's a mistake, but what is it?
 
+### Chapter 40
+
+Unanswered questions
+
+- Fast forward.
+- Alex is divisional manager. The other plants are in a mess.
+- And they're drowning in data.
+- Lou is focusing on some cash-flow issues, but inventory is a _much_ bigger problem.
+- They attempt to identify the division's constraints.
+- Recognising that an organisation is a system of individuals, and can have constraints of its own.
+- Identifying physical constraints is (relatively) easy; with behavioural patterns it's very different.
+- And once you've identified the constraints, how do you follow the other steps?
+- Thyeey need thinking processes, as Julie suggested.
+- What to change? What to change to? How to cause the change?
+- That remains to be discovered.
+
 ### Definitions
 
 - **Throughput**: the rate at which the system generates money through _sales_. [Ch. 8](#chapter-8)
