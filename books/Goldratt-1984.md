@@ -697,7 +697,28 @@ Doing deals, learning from science.
 - cf [[Popper 1959]], though Alex / Goldratt's approach appears to be verificationist: "As more and more predictions are verified, it becomes more obvious that the underlying hypothesis is correct."
 - Also touches on complexity theory. "One single common cause is the reason for a very large spectrum of different effects."
 - Julie connects the "IF ... THEN" reason to the Socratic dialogues.
-- They're lookig for Thinking Processes.
+- They're looking for Thinking Processes.
+
+### Chapter 39
+
+Problems at the plant.
+
+- A call from Bill.
+- Alex's numbers are great.
+- Hilton's aren't. His indicators are looking good, but his bottom line isn't. \[Leading and lagging metrics?]
+- This convinces Bill that the indicators are no use.
+- He wants Alex to come and explain everything to him.
+- Problem: Stacey and Bob have been playing expeditors(!)
+- Orders are beginning to ship late.
+- They get the gang together.
+- They're seeing starvation and flooding at the bottlenecks.
+- Expediting is making things worse.
+- Ralph had tuned his predictions and release of work, but now this isn't working.
+- The new orders have reduced the spare capacity of the upstream non-bottlenecks, and the inventory in front of the bottlenecks hasn't been adjusted to compensate.
+- Bob decides to continue processing the urgent orders as before, but to release materials for subsequent orders two weeks, rather than one week, in advance.
+- This means sales have to offer four weeks' lead time rather than three.
+- Alex and Lou. Alex isn't happy about this increase in lead time.
+- There's a mistake, but what is it?
 
 ### Definitions
 
