@@ -66,3 +66,85 @@
 יָשַׁב, to sit
 שַׁבָּת, sabbath
 הֲלֹם, hither
+
+# Chapter X
+
+ עָשָׂה, to do
+ שֶׁמֶשׁ, sun
+נֶפֶשׁ, soul (f)
+בַּיִת, house
+בֵּן, son
+יָרַד, to go down
+סוּס, horse
+מִצְוָה, command (f)
+אֲהָהּ, alas!
+תּוֹרָה, law (f)
+פֶּה, mouth
+נָתַן, to give, set
+זָכַר, to remember
+שָׁכַח, to forget
+דָּם, blood
+אָסַף, to gather
+לֹא, not
+בְּרָכָה, blessing
+גִּבּוֹר, mighty man, hero
+שִׁיר, song
+רוּחַ, wind, spirit (f)
+שָׁמַר, to keep
+יָם, sea
+מַלְכָּה, queen (f)
+דֶּרֶךְ, way
+
+# Chapter XI
+
+אֲרִי, lion
+חֲמוֹר, ass
+מְאֹד, very
+אָדָם, mankind
+אֲדָמָה, ground (f)
+כָּתַב, to write
+כָּרַת, to cut
+יְהוֹשֻׁעַ, Joshua
+מִצְרַיִם, Egypt
+עוֹלָם, age, duration
+בְּהֵמָה, beast, cattle (f)
+שָׁבַת, to rest
+שָׁפַךְ, to shed
+שָׁאַל, to ask
+תּפִלָּה, prayer (f)
+עַד־, until, unto
+רַב, much (pl. רַבִּים)
+אֹכֶל, food
+מֵעוֹלָם, from of old
+בְּרִית, covenant (f)
+עַד־עוֹלָם, for ever
+מָשַׁל (בּ), to rule (over)
+פָּעַל, to do
+שְׁמוּאֵל, Samuel
+יוֹסֵף, Joseph
+אָח, brother
+חָדַל, to leave off, cease
+
+# Chapter XII
+
+שָׁכַן, to dwell
+בָּרָא, to create
+אָמַר, to say
+הָיָה, to be
+סֵףֶר, book
+חָכָם, wise
+צָפוֹן, north
+נַעַר, lad
+נַעֲרָה, girl (f)
+עוֹף, fowl
+אָכַל, to eat
+שָׂרָף, seraph
+מָחָר, tomorrow
+עָצוּם, powerful
+הָלַךְ, to go
+הָרַג, to slay
+אֹיֵב, enemy
+הֵן, הִנִּה, behold
+יִצְחָק, Isaac
+מִדְבָּר, desert
+מָחָה, to destroy
