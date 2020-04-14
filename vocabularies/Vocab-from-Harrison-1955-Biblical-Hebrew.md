@@ -148,3 +148,22 @@
 יִצְחָק, Isaac
 מִדְבָּר, desert
 מָחָה, to destroy
+
+# Chapter XIII
+
+שָׁלוֹם, peace
+פַּרְעֹה, Pharaoh
+עַל־, upon, over
+חַיִּים, life (pl)
+אַבְרָהָם, Abraham
+דָּוִד, David
+שָׁנָה, year
+שָׁאוּל, Saul
+תָּמִים, perfect
+קָדוֹשׁ, holy
+עֶבֶד, servant
+יַעֲקֹב, Jacob
+יָשָׁר, upright
+בָּשָׂר, flesh
+קָבַץ, to gather
+
