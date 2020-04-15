@@ -167,3 +167,20 @@
 בָּשָׂר, flesh
 קָבַץ, to gather
 
+# Chapter XIV
+
+אֵת, with
+אַחֲרֵי, after
+לִפְנֵי, before
+דָּג, fish
+אֶל־, towards
+תַּחַת, under
+רָדַף, to pursue
+מָכַר, to sell
+שׁוֹר, ox
+כֹּהֵן, priest
+חָדָשׁ, new
+יֶלֶד, boy
+יָשַׁב, to sit
+בֵּין, between
+לֶחֶם, bread
