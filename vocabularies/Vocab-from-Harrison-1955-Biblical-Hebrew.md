@@ -184,3 +184,21 @@
 יָשַׁב, to sit
 בֵּין, between
 לֶחֶם, bread
+
+# Chapter XV
+
+כִּי אִם, except
+יָצָא, to go out
+קָצַף, to be angry
+קוּם, to arise, stand
+עָבַר, to pass over, cross
+נָהָר, river
+כָּבוֹד, glory
+גָּנַב, to steal
+נָשָׂא, to lift up
+פֶּן־, lest
+פָּקַד, to visit
+נָפַל, to fall
+מֵת, dead
+אֶבְיוֹן, poor
+זָכָר, male
