@@ -202,3 +202,27 @@
 מֵת, dead
 אֶבְיוֹן, poor
 זָכָר, male
+
+# Chapter XVI
+
+לחם, to fight (Niph.)
+אֱמֹרִי, Amorites
+נחם, to repent (Niph.)
+קֹטוֹן, small, little
+כסה, to conceal (Pi.)
+צֶלֶם, image, likeness
+זְרוֹעַ, arm
+זֶבַח, sacrifice
+חָבַשׁ, to bind, gird
+אָרַר, to curse
+בקשׁ, to seek (Pi.)
+סתר, to hide (Pi.)
+יָכֹל, to be able
+שָׁתָה, to drink
+יְאֹר, river
+בּכוֹר , firstborn
+כֹּה, thus
+זָקֵן, old, elder
+זָבַח, to sacrifice
+אַהֲרֹן, Aaron
+כָּבֵד, to be heavy; (Pi.) to harden
