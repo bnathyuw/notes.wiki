@@ -226,3 +226,138 @@
 זָבַח, to sacrifice
 אַהֲרֹן, Aaron
 כָּבֵד, to be heavy; (Pi.) to harden
+
+# Chapter XVII
+
+שׁחת, to destroy (Hiph.)
+בּוֹא, to enter
+עֵץ, tree, twig
+פֶּתַח, opening, gate
+קָשַׁשׁ, to gather, collect
+מוּת, to kill, put to death
+כָּשַׁל, to stumble
+אָדוֹן, lord, master
+קֶבֶר, grave
+יֵשׁ, (יֶשׁ־), there is
+שׁלך, to cast (Hiph.)
+בְּתוֹךְ, among, within
+רָשָׁע , wicked
+קָבַר, to bury
+כֵּן, so, thus
+חבא, to hide oneself (Hith.)
+תָּוֶךְ, middle
+אַיִן, no, none
+מָלַךְ, to be king; (Hiph.) to make king
+קָדַשׁ, to be holy; (Pi.) to hallow, to sanctify
+חָזַק, to be strong; (Hith.) to take courage
+
+# Chapter XVIII
+
+צֶדֶק, righteousness
+קֶשֶׁת, bow (f)
+כֶּרֶם, vineyard
+רֶגֶל, foot (f)
+שָׁפָה, lip (f)
+גֹּדֶל, greatness
+חָכְמָה , wisdom (f)
+עֵצָה, counsel (f)
+נְקָמָה, vengeance (f)
+עַתָּה, now, shortly
+מַלְאָךְ, messenger
+חַיִל, force, army
+עֵגֶל, calf
+שִׁפְחָה, handmaid (f)
+בֶּרֶךְ, knee (f)
+
+# Chapter XIX
+
+גָּבֹהַּ, tall
+רָחֵל, Rachel
+לֵאָה, Leah
+חֶסֶד, kindness
+גָּדַל, to grow, to become great
+אָהֵב, to love
+שֵׁבֶט, tribe, sceptre
+שְׁלֹמֹן, Solomon
+חֹדֶשׁ, month
+בַּעַל, lord, master, husband
+פֶּקַַח , Pekah
+בָּבֶל, Babylon
+יָדַע, to know
+בָּטַח, to trust
+מִלְחָמָה, battle, war (f)
+
+# Chapter XX
+
+בקשׁ, (Pi`el) to seek
+שׁמד, (Hiph.) to destroy
+מָצָא, to find
+רָעָב, famine
+שָׁרַף, to burn
+אֱמֶת, truth (f)
+יָרֵא, to fear
+כָּרַת בְּרִית, to make a covenant
+קֶדֶם, east
+לְעַמַן, in order that
+אַיֵּה, where?
+אֵיךְ, how?
+רֹעֶה, shepherd
+שָׁפַט, to judge
+בָּחַר, to choose
+מָאַס, to reject, despise
+מֹשֶׁה, Moses
+עוֹלָה, burnt-offering
+זֶרַע, seed
+לָשׁוֹן, tongue (f)
+מִנְחָה, meal-offering
+בָּנָה, to build
+אַף, also, moreover
+רֵעַ, friend, companion
+
+# Chapter XXI
+
+נגשׁ, (Niph.) to draw near
+נָקַם, to avenge
+נָשַׁק, to kiss
+חָלַק, to divide
+דבר, (Pi.) to speak
+חָכַם, to be wise
+נַחֲלָם, possession, inheritance (f)
+רָחַק, to be distant, withdraw
+נצל, (Hiph.) to deliver
+נבא, (Niph.) to prophesy
+חָטָא, to sin
+חָלַם, to dream
+עָנָה, to answer
+עֲנָתוֹת, Anathoth
+נכה, (Hiph.) to strike, kill
+נָטַשׁ, to leave, allow
+חֲצִי, half
+עָמַד, to stand
+שָׁכַב, to sleep
+קֹדֶשׁ, holiness
+יְהוֹנָתָן, Jonathan
+נָגַע, to touch, reach
+עָבַד, to serve, till ground
+סָפַר, to count, write; (Pi.) to recount
+
+# Chapter XXII
+
+ברך, (Pi.) to bless
+שׁען, (Niph.) to lean
+שׁבע, (Niph.) to swear
+שָׂנֵא, to hate
+מאן(Pi.) to refuse, be unwilling
+אִם, if, whether
+מָלֵא , to be full; (Pi.) to fill
+שָׁלַח, to send, let go
+נָתַץ, to break down
+מָשַׁח, to anoint
+יָצַק, to pour out
+מִשְׁחָה, unction (f)
+חֲנִית, spear
+חָמָס, violence
+שָׁחַת, to be corrupt
+אָדוֹן, lord, master
+רָעָה, evil (f)
+נָבַט, to look (Hiph.)
