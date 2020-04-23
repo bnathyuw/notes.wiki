@@ -69,8 +69,8 @@
 
 # Chapter X
 
- עָשָׂה	to do
- שֶׁמֶשׁ	sun	m
+עָשָׂה	to do
+שֶׁמֶשׁ	sun	m
 נֶפֶשׁ	soul	f
 בַּיִת	house	m
 בֵּן	son	m
@@ -80,7 +80,7 @@
 אֲהָהּ	alas!
 תּוֹרָה	law	f
 פֶּה	mouth	m
-נָתַן	to give, set
+נָתַן	to give, to set
 זָכַר	to remember
 שָׁכַח	to forget
 דָּם	blood	m
@@ -113,7 +113,8 @@
 שָׁאַל	to ask
 תּפִלָּה	prayer	f
 עַד־	until, unto
-רַב	much (pl. רַבִּים)
+רַב	much  
+רַבִּים	many	pl
 אֹכֶל	food	m
 מֵעוֹלָם	from of old
 בְּרִית	covenant	f
@@ -144,7 +145,7 @@
 הָלַךְ	to go
 הָרַג	to slay
 אֹיֵב	enemy	m
-הֵן	הִנִּה, behold
+הֵן, הִנִּה	behold
 יִצְחָק	Isaac	m
 מִדְבָּר	desert	m
 מָחָה	to destroy
@@ -190,8 +191,8 @@
 כִּי אִם	except
 יָצָא	to go out
 קָצַף	to be angry
-קוּם	to arise, stand
-עָבַר	to pass over, cross
+קוּם	to arise, to stand
+עָבַר	to pass over, to cross
 נָהָר	river	m
 כָּבוֹד	glory	m
 גָּנַב	to steal
@@ -205,18 +206,18 @@
 
 # Chapter XVI
 
-לחם	to fight (Niph.)
+לחם (Niph.)	to fight
 אֱמֹרִי	Amorites	m pl
-נחם	to repent (Niph.)
+נחם (Niph.)	to repent
 קֹטוֹן	small, little
-כסה	to conceal (Pi.)
+כסה (Pi.)	to conceal
 צֶלֶם	image, likeness	m
 זְרוֹעַ	arm	m
 זֶבַח	sacrifice	m
-חָבַשׁ	to bind, gird
+חָבַשׁ	to bind, to gird
 אָרַר	to curse
-בקשׁ	to seek (Pi.)
-סתר	to hide (Pi.)
+בקשׁ (Pi.)	to seek
+סתר (Pi.)	to hide
 יָכֹל	to be able
 שָׁתָה	to drink
 יְאֹר	river	m
@@ -225,31 +226,35 @@
 זָקֵן	old, elder
 זָבַח	to sacrifice
 אַהֲרֹן	Aaron	m
-כָּבֵד	to be heavy; (Pi.) to harden
+כָּבֵד	to be heavy
+כבד (Pi.)	to harden
 
 # Chapter XVII
 
-שׁחת	to destroy (Hiph.)
+שׁחת (Hiph.)	to destroy
 בּוֹא	to enter
 עֵץ	tree, twig	m
 פֶּתַח	opening, gate	m
-קָשַׁשׁ	to gather, collect
+קָשַׁשׁ	to gather, to collect
 מוּת	to kill, put to death
 כָּשַׁל	to stumble
 אָדוֹן	lord, master	m
 קֶבֶר	grave	m
 יֵשׁ	(יֶשׁ־), there is
-שׁלך	to cast (Hiph.)
+שׁלך (Hiph.)	to cast
 בְּתוֹךְ	among, within
 רָשָׁע	wicked
 קָבַר	to bury
 כֵּן	so, thus
-חבא	to hide oneself (Hith.)
+חבא (Hith.)	to hide oneself
 תָּוֶךְ	middle	m
 אַיִן	no, none
-מָלַךְ	to be king; (Hiph.) to make king
-קָדַשׁ	to be holy; (Pi.) to hallow, to sanctify
-חָזַק	to be strong; (Hith.) to take courage
+מָלַךְ	to be king
+מלך (Hiph.)	to make king
+קָדַשׁ	to be holy
+קדשׁ (Pi.)	to hallow, to sanctify
+חָזַק	to be strong
+חזק (Hith.)	to take courage
 
 # Chapter XVIII
 
@@ -289,8 +294,8 @@
 
 # Chapter XX
 
-בקשׁ	(Pi`el) to seek
-שׁמד	(Hiph.) to destroy
+בקשׁ(Pi.) 	to seek
+שׁמד (Hiph.)	to destroy
 מָצָא	to find
 רָעָב	famine	m
 שָׁרַף	to burn
@@ -316,41 +321,43 @@
 
 # Chapter XXI
 
-נגשׁ	(Niph.) to draw near
+נגשׁ (Niph.)	to draw near
 נָקַם	to avenge
 נָשַׁק	to kiss
 חָלַק	to divide
-דבר	(Pi.) to speak
+דבר (Pi.)	to speak
 חָכַם	to be wise
 נַחֲלָם	possession, inheritance	f
-רָחַק	to be distant, withdraw
-נצל	(Hiph.) to deliver
-נבא	(Niph.) to prophesy
+רָחַק	to be distant, to withdraw
+נצל (Hiph.)	to deliver
+נבא (Niph.)	to prophesy
 חָטָא	to sin
 חָלַם	to dream
 עָנָה	to answer
 עֲנָתוֹת	Anathoth
-נכה	(Hiph.) to strike, kill
+נכה (Hiph.)	to strike, to kill
 נָטַשׁ	to leave, allow
 חֲצִי	half	m
 עָמַד	to stand
 שָׁכַב	to sleep
 קֹדֶשׁ	holiness	m
 יְהוֹנָתָן	Jonathan	m
-נָגַע	to touch, reach
-עָבַד	to serve, till ground
-סָפַר	to count, write; (Pi.) to recount
+נָגַע	to touch, to reach
+עָבַד	to serve, to till ground
+סָפַר	to count, to write
+ספר (Pi.)	to recount
 
 # Chapter XXII
 
-ברך	(Pi.) to bless
-שׁען	(Niph.) to lean
-שׁבע	(Niph.) to swear
+ברך (Pi.)	to bless
+שׁען (Niph.)	to lean
+שׁבע (Niph.)	to swear
 שָׂנֵא	to hate
-מאן(Pi.) to refuse	be unwilling
+מאן (Pi.)	to refuse, to be unwilling
 אִם	if, whether
-מָלֵא	to be full; (Pi.) to fill
-שָׁלַח	to send, let go
+מָלֵא	to be full
+מלא (Pi.)	to fill
+שָׁלַח	to send, to let go
 נָתַץ	to break down
 מָשַׁח	to anoint
 יָצַק	to pour out
@@ -360,13 +367,16 @@
 שָׁחַת	to be corrupt
 אָדוֹן	lord, master	m
 רָעָה	evil	f
-נָבַט	to look (Hiph.)
+נָבַט (Hiph.)	to look
 
 # Chapter XXIII
 
-מוּת	to die; (Hiph.) put to death
-בּוֹא	to come; (Hiph.) to bring
-שׁוּב	to return; (Hiph.) to restore
+מוּת	to die
+מות (Hiph.)	put to death
+בּוֹא	to come
+בוא (Hiph.)	to bring
+שׁוּב	to return
+שוב (Hiph.)	o restore
 יָטַב	to be good
 נַחַל	stream	m
 נוּחַ	to rest
@@ -384,10 +394,11 @@
 
 עָלַה	to go up
 הָרָה	to conceive
-סָבַב	to turn, turn away
+סָבַב	to turn, to turn away
 תֹּבוּ	desolation	m
 הָיָה	to be, become
-קָלַל	to be light, trifling; (Pi.) to curse
+קָלַל	to be light, to be trifling
+קלל (Pi.)	to curse
 בָּכָה	to weep
 חָנַן	to pity
 מָאוֹרת	luminary	m
@@ -397,6 +408,6 @@
 רָבָה	to multiply
 שָׁבָה	to take captive
 נְשָׁמָה	breath, life	f
-רָחַף	to hover, soar
+רָחַף	to hover, to soar
 פָּרָה	to be fruitful
-יָתַר	(Niph.) to remain
+יָתַר (Niph.)	to remain
