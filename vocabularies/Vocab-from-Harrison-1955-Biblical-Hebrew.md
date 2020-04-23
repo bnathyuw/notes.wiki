@@ -7,7 +7,7 @@
 מֶלֶךְ	king	m
 אִשָּׁה	woman	f
 רָם	high
-שָׁמַיִם	heavens m pl
+שָׁמַיִם	heavens	m pl
 עַם	people	m
 אֱלֹהִים	God	m pl
 בֹּקֶר	morning	m
@@ -113,7 +113,7 @@
 שָׁאַל	to ask
 תּפִלָּה	prayer	f
 עַד־	until, unto
-רַב	much  
+רַב	much
 רַבִּים	many	pl
 אֹכֶל	food	m
 מֵעוֹלָם	from of old
@@ -294,7 +294,7 @@
 
 # Chapter XX
 
-בקשׁ(Pi.) 	to seek
+בקשׁ (Pi.) 	to seek
 שׁמד (Hiph.)	to destroy
 מָצָא	to find
 רָעָב	famine	m
