@@ -22,7 +22,7 @@
 גָּדוֹל, great
 אוֹר, light
 
-## Chapter VIII
+# Chapter VIII
 
 הַר, mountain
 רֹאשׁ, head
@@ -361,3 +361,42 @@
 אָדוֹן, lord, master
 רָעָה, evil (f)
 נָבַט, to look (Hiph.)
+
+# Chapter XXIII
+
+מוּת, to die; (Hiph.) put to death
+בּוֹא, to come; (Hiph.) to bring
+שׁוּב , to return; (Hiph.) to restore
+יָטַב, to be good
+נַחַל , stream
+נוּחַ, to rest
+אֵלִיָּהוּ, Elijah
+יָשֵׁן, to sleep
+נְבֵלָה, corpse (f)
+קוּם, to arise
+שֹׁמְרוֹן, Samaria
+בּוֹשׁ, to be ashamed
+זַיִת, olive
+יָצָא, to go out
+פָּצַר בְּ, to urge
+
+# Chapter XXIV
+
+עָלַה, to go up
+הָרָה, to conceive
+סָבַב, to turn, turn away
+תֹּבוּ, desolation
+הָיָה, to be, become
+קָלַל, to be light, trifling; (Pi.) to curse
+בָּכָה, to weep
+חָנַן, to pity
+מָאוֹרת, luminary
+יַבָּשָׁה, dry land (f)
+חָיָה, to live
+כַּד, earthen jar, pitcher (f)
+רָבָה, to multiply
+שָׁבָה, to take captive
+נְשָׁמָה, breath, life (f)
+רָחַף, to hover, soar
+פָּרָה, to be fruitful
+יָתַר, (Niph.) to remain
