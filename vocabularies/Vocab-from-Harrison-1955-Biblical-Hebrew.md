@@ -13,7 +13,7 @@
 בֹּקֶר	morning	m
 מַיִם	water(s)	m pl
 עִיר	city	f
-חֹשֶׁךְ	darkness	m
+חשֶׁךְ	darkness	m
 טוֹב	good
 רַע	bad
 עַיִן	eye	f
@@ -310,7 +310,7 @@
 שָׁפַט	to judge
 בָּחַר	to choose
 מָאַס	to reject, despise
-מֹשֶׁה	Moses	m
+משֶׁה	Moses	m
 עוֹלָה	burnt-offering	m
 זֶרַע	seed	m
 לָשׁוֹן	tongue	f
