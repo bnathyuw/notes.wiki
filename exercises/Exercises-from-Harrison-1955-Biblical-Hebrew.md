@@ -1,0 +1,42 @@
+# Exercise 6
+
+הָאִישׁ
+הָעָם
+הַמַּיִם
+הַיּוֹם
+הַמֶּלֶךְ
+הָרָקִיעַ
+הַקּוֹל
+הַחשֶׁךְ
+הָעַיִן
+הַבֹּקֶר
+אִשָּׁה
+יוֹם
+הֶעָפָר
+הָאוֹר
+
+# Exercise 7
+
+## (a)
+1. The prophet is good.
+2. The good prophet.
+3. The great and good morning.
+4. The mountain is high.
+5. The man and the prophet.
+6. The temple is great and good.
+7. The night and the day.
+8. The daughter and the woman.
+9. The man is the king.
+10. The gold is good.
+
+## (b)
+1. הָאִישׁ הַגָּדוֹל.
+2. הַיּוֹם.
+3. הָעֶרֶב וְהַבֹּקֶר.
+4. זָהָב וָכֶסֶף.
+5. הַמֶּלֶךְ גָּדוֹל וְטוֹב.
+6. הַיָּד וְהָעַיִן.
+7. הָאִשָּׁה וְהָאִישׁ.
+8. גָּדוֹל הָעָם.
+9. הֶחֳלִי וְהַנָּבִיא.
+10. הַיּוֹם הַגָּדוֹל וְהַלַּיְלָה הָרָע.
