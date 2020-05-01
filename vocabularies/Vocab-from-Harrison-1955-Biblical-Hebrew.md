@@ -2,17 +2,17 @@
 
 אֶרֶץ	earth	f
 יוֹם	day	m
-אִישׁ	man	m
-קוֹל	voice	m
+אִישׁ	man	m (pl. אֲנָשִׁים)
+קוֹל	voice	m (pl. קוֹלוֹת)
 מֶלֶךְ	king	m
-אִשָּׁה	woman	f
+אִשָּׁה	woman	f (pl. נָשִׁים)
 רָם	high
 שָׁמַיִם	heavens	m pl
 עַם	people	m
 אֱלֹהִים	God	m pl
 בֹּקֶר	morning	m
 מַיִם	water(s)	m pl
-עִיר	city	f
+עִיר	city	f (pl. עָרִים)
 חשֶׁךְ	darkness	m
 טוֹב	good
 רַע	bad
@@ -22,17 +22,22 @@
 גָּדוֹל	great
 אוֹר	light	m
 
+## In text of chapter
+
+בַּעַל	Baal	m
+אֹיֵב	enemy	m
+
 # Chapter VIII
 
 הַר	mountain	m
 רֹאשׁ	head	m
 דָּבָר	word	m
 עֶרֶב	evening	m
-לַיְלָה	night	m
+לַיְלָה	night	m (pl. לַיְלוֹת)
 יַרְכָה	side	f
 זָהָב	gold	m
 קָצֵר	short
-אֶבֶן	stone	f
+אֶבֶן	stone	f (pl. אֲבָנִים)
 חֳלִי	disease	m
 הֵיכָל	temple, palace	m
 קָרָא	to call
@@ -43,6 +48,15 @@
 חֶרֶב	sword	f
 רָאָה	to see
 
+## In text of chapter
+
+פָּרָה	cow	f
+לֶחֶם	bread	m
+דָבָר	word	m
+שׁוֹר	ox	m
+חֲמוֹר	ass	m
+יְהוּדָה	Judah	m
+
 # Chapter IX
 
 אֹזֶן	ear	f
@@ -51,10 +65,10 @@
 יֶלֶד	boy	m
 עַל־	over, upon
 אֶל־	unto
-אֵשׁ	firem
-כּוֹכָב	starm
+אֵשׁ	fire	f
+כּוֹכָב	star	m
 מִדְבָּה	desert	m
-עֵץ	treem
+עֵץ	tree	m
 שָׂפָה	lip	f
 קָדוֹשׁ	holy
 צַדִּיק	righteous
@@ -66,6 +80,55 @@
 יָשַׁב	to sit
 שַׁבָּת	sabbath	m
 הֲלֹם	hither
+
+## In text of chapter
+
+דָּוִד	David	m
+סוּס	horse	m
+שֹׁפֵט	judge	m
+אַשּׁוּר	people of Assyria	m
+יִשְׂרָאֵל	Israel	m
+לְבָנוֹן	Lebanon	m
+פְּרָת	Euphrates	m
+אָבִיב	Abib	m
+רֹעֶה	shepherd	m
+אָב	father	m (pl. אָבוֹת)
+אֵילַת	Elath	f
+נַחַת	rest	f
+מִרְיָם	Miriam	f
+אֵם	mother	f
+כַּלָּה	bride	f
+פָּרָס	Persia	f
+צִיּוֹן	Zion	f
+נֶפֶשׁ	soul, life	f
+בְּכוֹרָה	birthright	f
+טוֹבָה	goodness	f
+כּוֹס	cup	f
+מִשְׁכָּב	couch	f
+בְּאֵר	well, cistern	m (pl. בְּאֵרוֹת)
+שָׁרָה	princess	f
+מֶלְקָחַיִם	tongs	f du
+דְּלָתַיִם	double door	f du
+שְׁנַיִם	two
+שִׁבְעָתַיִם	sevenfold
+שָׁנָה	year	f
+חֲלוֹם	dream	m (pl. חֲלוֹמוֹת)
+לֵבת, לֵבָב	heart	m (pl. לְבָבוֹת)
+שׁוֹפָר	trumpet	m (pl. שׁוֹפָרוֹת)
+מִזְבֵּחַ	altar	m (pl. מִזְבֵּחוֹת)
+מָקוֹם	place	m (pl. מְקוֹמוֹת)
+אוֹת	sign	m (pl. אוֹתוֹת)
+מַקֵּל	staff	m (pl. מַקְּלוֹת)
+עוֹר	skin	m (pl. עוֹרוֹת)
+שֻׁלְחָן	table	m (pl. שֻׁלְחָנוֹת)
+שֵׁם	name	m (pl. שֵׁמוֹת)
+כִּסֵּא	throne	m (pl. כִּסְּאוֹת)
+יוֹנה	dove	f (pl. יוֹנִים)
+חִטָּה	wheat	f (pl. חִטִּים)
+אֵלָה	terebinth	f (pl. אֵלִים)
+שְׁעוֹרָה	barley	f (pl. שֶׁעוֹרִים)
+מִלָּה	word	f (pl. מִלִּים)
+תְּאֵנָה	fig tree	f (pl. תְּאֵנִים)
 
 # Chapter X
 
