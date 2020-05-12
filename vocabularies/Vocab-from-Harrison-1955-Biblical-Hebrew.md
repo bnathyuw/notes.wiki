@@ -183,6 +183,8 @@
 שָׁם	there
 שָׁמָּה	thither
 מִשָּׁם	thence
+עָצוּם	powerful
+מְאֹד	very
 
 # Chapter XI
 
