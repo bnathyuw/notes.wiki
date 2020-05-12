@@ -52,7 +52,6 @@
 
 פָּרָה	cow	f
 לֶחֶם	bread	m
-דָבָר	word	m
 שׁוֹר	ox	m
 חֲמוֹר	ass	m
 יְהוּדָה	Judah	m
@@ -112,6 +111,10 @@
 שְׁנַיִם	two
 שִׁבְעָתַיִם	sevenfold
 שָׁנָה	year	f
+פָּנִים	face	m pl
+חַיִּים	life	m pl
+עֲלוּמִים	youth	m pl
+זְקֻנִים	old age	m pl
 חֲלוֹם	dream	m (pl. חֲלוֹמוֹת)
 לֵבת, לֵבָב	heart	m (pl. לְבָבוֹת)
 שׁוֹפָר	trumpet	m (pl. שׁוֹפָרוֹת)
