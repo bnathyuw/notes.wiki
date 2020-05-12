@@ -161,6 +161,29 @@
 מַלְכָּה	queen	f
 דֶּרֶךְ	way	m
 
+## In text of chapter
+
+אֲנִי, אָנוֹכִי	I
+אַתָּה	thou m
+אַתְּ	thou f
+הוּא	he, that m
+הִיא	she, that f
+אֲנַהְנוּ	we
+אַתֶּם	you m pl
+אַתֶּן, אַתֵּנָה	you f pl
+הֵם, הֵמָּה	they, those m
+הֵן, הֵנָּה	they, those f
+זֶה	this m
+זֹאת	this f
+אֵלֶּה	these
+מִי	who?, whoever
+מָה	what?, whatever
+גּוֹרָא	dreadful
+אֲשֶׁר	which
+שָׁם	there
+שָׁמָּה	thither
+מִשָּׁם	thence
+
 # Chapter XI
 
 אֲרִי	lion	m
@@ -360,7 +383,7 @@
 
 # Chapter XX
 
-בקשׁ (Pi.) 	to seek
+בקשׁ (Pi.)	to seek
 שׁמד (Hiph.)	to destroy
 מָצָא	to find
 רָעָב	famine	m
