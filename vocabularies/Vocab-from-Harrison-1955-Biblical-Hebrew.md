@@ -168,7 +168,7 @@
 אַתְּ	thou f
 הוּא	he, that m
 הִיא	she, that f
-אֲנַהְנוּ	we
+אֲנַחְנוּ	we
 אַתֶּם	you m pl
 אַתֶּן, אַתֵּנָה	you f pl
 הֵם, הֵמָּה	they, those m
