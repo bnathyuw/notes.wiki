@@ -202,7 +202,7 @@
 שָׁבַת	to rest
 שָׁפַךְ	to shed
 שָׁאַל	to ask
-תּפִלָּה	prayer	f
+תְּפִלָּה	prayer	f
 עַד־	until, unto
 רַב	much
 רַבִּים	many	pl
@@ -331,7 +331,7 @@
 כָּשַׁל	to stumble
 אָדוֹן	lord, master	m
 קֶבֶר	grave	m
-יֵשׁ	(יֶשׁ־), there is
+יֵשׁ, (יֶשׁ־)	there is
 שׁלך (Hiph.)	to cast
 בְּתוֹךְ	among, within
 רָשָׁע	wicked
@@ -467,7 +467,7 @@
 בּוֹא	to come
 בוא (Hiph.)	to bring
 שׁוּב	to return
-שוב (Hiph.)	o restore
+שוב (Hiph.)	to restore
 יָטַב	to be good
 נַחַל	stream	m
 נוּחַ	to rest
