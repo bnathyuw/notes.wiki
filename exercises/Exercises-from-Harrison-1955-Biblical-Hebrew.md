@@ -70,6 +70,16 @@
 # Exercise 9
 
 ## (a)
+1. I am the man.
+2. The great darkness is the night.
+3. You are the good daughter.
+4. That is a good man.
+5. What is it?
+6. These heroes.
+7. What is this that he has done?
+8. That good daughter.
+9. How high is this place!
+10. Is he very powerful?
 
 ## (b)
 1. אֵלֶּה הָאֲנָשִׁים הַחֲכָמִים
