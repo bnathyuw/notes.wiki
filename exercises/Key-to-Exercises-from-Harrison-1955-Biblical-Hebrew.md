@@ -92,3 +92,29 @@
 8. הוּא הָאִישׁ אֲשֶׁר עַל־הַבָּיִת
 9. אֲנִי הַמֶּלֶךְ הֶעָצוּם אֲשֶׁר עַל־הָאָרֶץ הַגְּדוֹלָה
 10. אֵלֶּה הַשָּׁמַיִם וְהָאָרֶץ וְהַיָּם
+
+# Exercise 10
+
+## (a)
+1. In peace.
+2. Like Jehovah.
+3. For sickness.
+4. To Samuel.
+5. Day and night are in the heavens.
+6. The king has a son.
+7. Bread and water are very good.
+8. From darkness until the day.
+9. Dust from the ground are we.
+10. God is in this temple.
+
+## (b)
+1. בֵּאלֹהִים
+2. כַּאֲרִי
+3. לִיהוֹשֻׁעַ
+4. יהוה הוּא בַּשָּׁמָיִם
+5. מִן־הָהָר
+6. הַבֵּן הוּא כַּמֶּלֶךְ
+7. בָּהָר הָרָם בַּבֹּקֶר
+8. הַהֵיכָל הוּא לַמֶּלֶךְ
+9. הָעָם הֶחָכָם הוּא בַּהֵיכָל בָּעֶרֶב
+10. בַּת וּבֵן לַנָּבִיא
