@@ -118,3 +118,55 @@
 8. הַהֵיכָל הוּא לַמֶּלֶךְ
 9. הָעָם הֶחָכָם הוּא בַּהֵיכָל בָּעֶרֶב
 10. בַּת וּבֵן לַנָּבִיא
+
+# Exercise 11
+
+## (a)
+1. I have heard the prophet.
+2. The woman did not hear the voice in the great garden.
+3. I remember the man who shed the blood in the desert.
+4. I wrote in the book in this day.
+5. These are the bad mares which we killed on the ground.
+6. May he keep the good queen in the palace.
+7. And behold, the man took this woman for a wife.
+8. And the man Isaac was very great in the land.
+9. You shall keep the commands which God has given.
+10. The man whom God created is good.
+
+## (b)
+1. אֶכְתֹּב בְּסֵפֶר
+2. מִי הַגִּבּוֹרִים וְהַנְּבִיאִים הָאֵלֶּה
+3. קָרָא זֶה אֶל־זֶה וְאָמַר גָּדוֹל יהוה
+4. אָכַלְתְּ מִן־הָעֵץ
+5. יִשְׁמַע יהוה אֶת־הָאִישׁ אֲשֶׁר לֹא־יִשְׁפַּךְ דָּם
+6. הֲלֹא נָתַן הָאֱלֹהִים בֵּן וּבַת לַנָּבִיא
+7. תִּשְׁמֹרְנָה אֶת־הַדְּבָרִים אֲשֶׁר בַּסֵּפֶר
+8. בָּרָא אֱלֹהִים טוֹב וָרָע וְיוֹם וָלָיְלָה
+9. זָכַרְתִּי אֶת־אֲשֶׁר שָׁמַעְתִּי בַּהֵיכָל
+10. לֹא יִשְׁמֹר אֶת־הַדְּבָרִים אֲשֶׁר נָתַן הַנָּבִיא לָעָם בַּמִּדְבָּר
+
+# Exercise 12
+
+## (a)
+1. The good mares of the king.
+2. The prophet took a horse belonging to the king.
+3. These are the days of the years of the life of the bad king.
+4. God set the sun in the firmament of the heaven.
+5. He said, I am the servant of Abraham.
+6. And in the presence of all the prophets shall he dwell.
+7. Thou hast kept the heart of the great king from evil.
+8. The people did not hear the words of the prophets of the Lord.
+9. The sword of gold is in the hand of the mighty man.
+10. You did not remember the words which the sons of the prophets of the Lord spake.
+
+## (b)
+1. אֱלֹהֵי הַשָּׁמַיִם וֵאלֹהֵי הָאָרֶץ
+2. קוֹל הָאֱלֹהִים בְּעִיר דָּוִד
+3. עֵינֵי הָאִישׁ עַל־סוּסֵי פַרְעֹה
+4. דִּבְרֵי הָעָם הֵם רָעִים מְאֹד בְּאָזְנֵי הַנָּבִיא
+5. הַסּוּס אֲשֶׁר לַמֶּלֶךְ הַטּוֹב בַּמִּדְבָּר
+6. הָרַג גִּבּוֹר שָׁאוּל אֶת־נְבִיאֵי יהוה בַּמָּקוֹם אֲשֶׁר יָשַׁב דָּוִד שָׁם
+7. לֹא נָבִיא אֲנִי וְלֹא בֶּן־נָבִיא
+8. אָמַר אָנֹכִי אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב
+9. תּוֹרַת יהוה הִיא טוֹבָה בְּעֵינֵי הָעָם
+10. הֶאָכַלְתְּ מִן־הָעֵץ אֲשֶׁר בְּגַן יהוה

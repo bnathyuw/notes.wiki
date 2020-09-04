@@ -241,6 +241,10 @@
 מִדְבָּר	desert	m
 מָחָה	to destroy
 
+## In text of chapter
+
+גַּן	garden	m
+
 # Chapter XIII
 
 שָׁלוֹם	peace	m
