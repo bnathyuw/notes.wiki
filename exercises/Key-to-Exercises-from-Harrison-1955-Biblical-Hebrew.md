@@ -170,3 +170,49 @@
 8. אָמַר אָנֹכִי אֱלֹהֵי אַבְרָהָם אֱלֹהֵי יִצְחָק וֵאלֹהֵי יַעֲקֹב
 9. תּוֹרַת יהוה הִיא טוֹבָה בְּעֵינֵי הָעָם
 10. הֶאָכַלְתְּ מִן־הָעֵץ אֲשֶׁר בְּגַן יהוה
+
+# Exercise 13
+
+## (a)
+1. From you (m).
+2. From him, or, from us.
+3. After thee (f).
+4. With her.
+5. Before the man.
+6. Their (f) horses.
+7. Their (m) mares.
+8. Your (f) righteousnesses.
+9. I have heard their (m) words.
+10. Your (m) hands.
+11. To them (m).
+12. Their (m) words are evil in the sight of Jehovah.
+13. The prophet sent his sons and his daughters towards the desert.
+14. We have heard thy (m) voice in the temple of the Lord.
+15. Between me and thee (m).
+16. And I did not pursue after the sons of Jacob.
+17. For I have kept the ways of Jehovah the God of Israel.
+18. In the book of the kings of Israel and Judah.
+19. They have not kept the commandments of Jehovah which he gave to them (m) on the mountain.
+20. And all his judgments are before thee (m).
+
+## (b)
+1. לְפָנַי
+2. אַחֲרֵיהֶן
+3. עָלָיו
+4. מִמֵּךְ
+5. אֲלֵיכֶם
+6. לִפְנֵיכֶם
+7. לְפָנֶיךָ
+8. פָּנַי
+9. יָדֵינוּ
+10. שְׂפָתַיִךְ
+11. צִדְקוֹתֵיהֶן
+12. דְּבָרֵינוּ
+13. סוּסָם
+14. סוּסֵיכֶן
+15. סוּסוֹתֵיכֶן
+16. בֵּינֵינוּ
+17. תַּחְתָּיו
+18. הִנֵּנִי
+19. שִׂפְתֵיהֶם
+20. יָדְךָ הַחֲזָקָה הִיא בָּעָם
